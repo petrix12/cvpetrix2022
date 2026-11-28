@@ -19,19 +19,16 @@ export default createStore({
 		},
 		intro: {
 			titulo1: '¡Hola, soy Pedro Bazó!',
-			// Actualizamos para destacar Seniority y Laravel/Vue sobre los acrónimos antiguos
-			descripcion1: 'Ingeniero de Software Senior especializado en el ecosistema Laravel & Vue.js, con más de 20 años transformando retos técnicos en soluciones escalables.',			
+			// Perfil 2026: full-stack senior (Laravel/Vue) + cloud/DevOps + Node e IA en flujo real
+			descripcion1: 'Ingeniero de Software Senior full-stack, con base sólida en Laravel y Vue.js y más de 20 años resolviendo problemas con software: de la automatización industrial al producto web en producción.',
 			titulo2: 'Visión Profesional',
-			// Un toque más Senior: hablamos de decisiones y eficiencia
-			descripcion2: 'Me apasiona resolver problemas complejos mediante arquitecturas limpias y eficientes. Estoy convencido de que la ingeniería de calidad no solo escribe código, sino que toma decisiones estratégicas para alcanzar los objetivos de negocio.',			
+			descripcion2: 'Me gusta aterrizar requisitos ambiguos en entregables claros: definir alcance, construir con criterio y validar con pruebas reales. La buena ingeniería no solo escribe código; toma decisiones que acercan el negocio al resultado.',
 			titulo3: 'Stack Tecnológico',
-			// Enfocado a lo que definimos para ticjob
-			descripcion3: 'Experto en PHP (Laravel) y arquitecturas de datos SQL, combinando potencia en el backend con interfaces modernas en Vue.js e infraestructura robusta en AWS y Docker.',			
+			descripcion3: 'Backend senior en PHP/Laravel y SQL (MySQL/MariaDB, SQL Server), frontend sólido en Vue.js, e infraestructura habitual con AWS (EC2, S3, RDS, ECS…) y Docker. Creciendo con fuerza en Node.js/Express y en desarrollo asistido por IA (Cursor, agentes y MCP).',
 			titulo4: 'Aprendizaje Continuo',
-			// Mantenemos la esencia pero con un toque más profesional
-			descripcion4: 'En un sector en constante evolución, mantengo un enfoque de capacitación continua para dominar las últimas tendencias en Cloud, DevOps y patrones de diseño de software.',			
+			descripcion4: 'El oficio cambia rápido: profundizo en Cloud, DevOps, Node y en flujos con LLMs —prompting avanzado, APIs de modelos e integración de agentes— para entregar más rápido sin bajar el listón de calidad.',
 			titulo5: 'Filosofía de Trabajo',
-			// Mantenemos tu frase de Edison que es muy personal y potente
+			// Frase de Edison: personal y potente; se mantiene
 			descripcion5: 'Mi mayor fortaleza es la persistencia y la capacidad analítica frente a problemas críticos. Me apropio de la frase de Thomas Edison: “Nuestra más grande debilidad yace en rendirnos. El camino más seguro hacia el éxito es siempre intentarlo una vez más”.'
 		},
 		destacados: [
@@ -1239,7 +1236,7 @@ export default createStore({
 		],
 		contact: {
 			texto: 'Quien no vive para servir, no sirve para vivir.',
-			direccion: 'C. Doeano Prendes Pando 6, 33207 Gijón, Asturias', /*'C4XW+29V, Caracas 1080, Distrito Capital. Res. Vista al Lago', */
+			direccion: 'C. Decano Prendes Pando 6, 33207 Gijón, Asturias', /*'C4XW+29V, Caracas 1080, Distrito Capital. Res. Vista al Lago', */
 			movil: '+34 613.98.00.99',
 			href_movil: 'tel:+34613980099',
 			/* Solo dígitos con código país (sin +) para wa.me — GitHub Pages no tiene backend de correo */

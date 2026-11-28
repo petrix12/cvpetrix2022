@@ -93,7 +93,7 @@ window.cvData = {
             stack: 'Node.js, Express, Angular, Cursor, MCP, Git.'
         },
         {
-            empresa: 'Klinikare',
+            empresa: 'Klinikare Digital Health',
             ubicacion_empresa: 'Guadalajara, España · Remoto',
             rol: 'Desarrollador Full-Stack',
             periodo: 'Sep 2024 – Abr 2026',
