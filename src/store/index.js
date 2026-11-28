@@ -10,6 +10,13 @@ export default createStore({
 			empresa: 'Soluciones++',
 			frase: 'En donde un clic (-) importa!!!'
 		},
+		// Video CV (AboutAuthor): una sola fuente de verdad; cambiar youtubeId al publicar uno nuevo
+		videoCv: {
+			seccionTitulo: 'Acerca de mi experiencia',
+			youtubeId: '1zjclNAMbvA',
+			titulo: 'Video presentación Ing. Pedro Bazó',
+			watchUrl: 'https://www.youtube.com/watch?v=1zjclNAMbvA'
+		},
 		intro: {
 			titulo1: '¡Hola, soy Pedro Bazó!',
 			// Actualizamos para destacar Seniority y Laravel/Vue sobre los acrónimos antiguos
@@ -1232,7 +1239,7 @@ export default createStore({
 		],
 		contact: {
 			texto: 'Quien no vive para servir, no sirve para vivir.',
-			direccion: 'C. Decano Prendes Pando 6, 33207 Gijón, Asturias', /*'C4XW+29V, Caracas 1080, Distrito Capital. Res. Vista al Lago', */
+			direccion: 'C. Doeano Prendes Pando 6, 33207 Gijón, Asturias', /*'C4XW+29V, Caracas 1080, Distrito Capital. Res. Vista al Lago', */
 			movil: '+34 613.98.00.99',
 			href_movil: 'tel:+34613980099',
 			mail: 'pedro.j.bazo.c@gmail.com'
