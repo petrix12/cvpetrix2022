@@ -1242,6 +1242,8 @@ export default createStore({
 			direccion: 'C. Doeano Prendes Pando 6, 33207 Gijón, Asturias', /*'C4XW+29V, Caracas 1080, Distrito Capital. Res. Vista al Lago', */
 			movil: '+34 613.98.00.99',
 			href_movil: 'tel:+34613980099',
+			/* Solo dígitos con código país (sin +) para wa.me — GitHub Pages no tiene backend de correo */
+			whatsapp: '34613980099',
 			mail: 'pedro.j.bazo.c@gmail.com'
 		},
 		sociales: [
