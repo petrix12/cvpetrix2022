@@ -38,6 +38,7 @@
 							<!-- <form action="" method="post">
 								<input type="email" name="email"><input type="submit"  value="Subscribe">
 							</form> -->
+							<!-- PDF sincronizado desde 00soportes/CV/CVs (año/fecha más reciente) vía npm run sync-cv / preserve / prebuild -->
 							<a href="cvpedrobazo.pdf" target="_blank" class="form-control text-center boton_cv">Ver mi CV</a>
 						</div>
 					</div>

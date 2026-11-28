@@ -3,6 +3,9 @@
   "version": "0.1.0",
   "private": true,
   "scripts": {
+    "sync-cv": "node scripts/sync-latest-cv.js",
+    "preserve": "node scripts/sync-latest-cv.js",
+    "prebuild": "node scripts/sync-latest-cv.js",
     "serve": "vue-cli-service serve",
     "build": "vue-cli-service build"
   },
