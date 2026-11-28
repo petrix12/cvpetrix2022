@@ -1,0 +1,14 @@
+services:
+  web:
+    build:
+      context: .
+      dockerfile: Dockerfile
+      args:
+        # Local: raíz del contenedor. Para parity con GitHub Pages: /cvpetrix2022
+        PUBLIC_PATH: /
+    image: cvpetrix2022:local
+    container_name: cvpetrix2022
+    ports:
+      # 8080 suele estar ocupado en este host; 8088 para local
+      - "8088:80"
+    restart: unless-stopped

@@ -1,0 +1,25 @@
+# Dependencias y artefactos locales (se generan en la imagen)
+node_modules
+dist
+.git
+.cursor
+.idea
+.vscode
+*.log
+.DS_Store
+.env
+.env.*
+
+# Solo CVs y cartas para sync-latest-cv (resto de soportes fuera del contexto)
+00soportes/**
+!00soportes/CV
+!00soportes/CV/CVs
+!00soportes/CV/CVs/**
+!00soportes/CV/Carta de presentación
+!00soportes/CV/Carta de presentación/**
+
+# Docs / planes / ruido
+**/*.md
+!README.md
+agent-transcripts
+terminals
