@@ -8,16 +8,17 @@ const routes = [
 		name: 'Home',
 		component: Home
 	},
-    {
-        path: '/admin',
-        name: 'Admin',
-        component: () => import('../views/Admin.vue')
-    }
-	//{
-		//path: '/about',
-		//name: 'About',
-		//component: () => import(/* webpackChunkName: "about" */ '../views/About.vue')
-	//}
+	{
+		path: '/admin',
+		name: 'Admin',
+		component: () => import('../views/Admin.vue')
+	},
+	// Anclas del tema (#intro, #portfolio…) en hash history se leen como rutas (/intro…).
+	// Si no hay match, la vista queda en blanco; redirigimos al Home.
+	{
+		path: '/:pathMatch(.*)*',
+		redirect: '/'
+	}
 ]
 
 /* const router = createRouter({

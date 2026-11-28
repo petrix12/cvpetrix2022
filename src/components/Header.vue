@@ -6,7 +6,8 @@
                     <!-- Descomente a continuación si prefiere usar un logotipo de texto -->
 					<!-- <h1><a href="#intro" class="scrollto">Soluciones++</a></h1> -->
 					<!-- Descomente a continuación si prefiere usar un logotipo de imagen -->
-					<a href="#intro"><img src="img/logo-completo-sm.png" alt="Logo de la aplicación" title="" height="35" /></a>
+					<!-- class scrollto: evita que Vue Router (hash) trate #intro como ruta /intro y deje la vista en blanco -->
+					<a href="#intro" class="scrollto"><img src="img/logo-completo-sm.png" alt="Logo de la aplicación" title="" height="35" /></a>
 				</div>
 				<nav id="nav-menu-container">
 					<ul class="nav-menu">

@@ -11,11 +11,11 @@
 						<div class="col-lg-3 col-md-6 footer-links">
 							<h4>Enlaces de utilidad</h4>
 							<ul>
-								<li><i class="ion-ios-arrow-right"></i> <a href="#intro">Inicio</a></li>
-								<li><i class="ion-ios-arrow-right"></i> <a href="#portfolio">Portafolio</a></li>
-								<li><i class="ion-ios-arrow-right"></i> <a href="#services">Servicios</a></li>
-								<li><i class="ion-ios-arrow-right"></i> <a href="#clients">Experiencia</a></li>
-								<li><i class="ion-ios-arrow-right"></i> <a href="#team">Estudios</a></li>
+								<li><i class="ion-ios-arrow-right"></i> <a href="#intro" class="scrollto">Inicio</a></li>
+								<li><i class="ion-ios-arrow-right"></i> <a href="#portfolio" class="scrollto">Portafolio</a></li>
+								<li><i class="ion-ios-arrow-right"></i> <a href="#services" class="scrollto">Servicios</a></li>
+								<li><i class="ion-ios-arrow-right"></i> <a href="#clients" class="scrollto">Experiencia</a></li>
+								<li><i class="ion-ios-arrow-right"></i> <a href="#team" class="scrollto">Estudios</a></li>
 							</ul>
 						</div>
 						<div class="col-lg-3 col-md-6 footer-contact">

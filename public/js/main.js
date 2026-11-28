@@ -64,8 +64,9 @@ jQuery(document).ready(function( $ ) {
     $("#mobile-nav, #mobile-nav-toggle").hide();
   }
 
-  // Smooth scroll for the menu and links with .scrollto classes
-  $('.nav-menu a, #mobile-nav a, .scrollto').on('click', function() {
+  // Smooth scroll for the menu, logo and links with .scrollto classes
+  // (return false evita que el hash cambie a #intro y Vue Router navegue a /intro)
+  $('.nav-menu a, #mobile-nav a, #logo a, .scrollto').on('click', function() {
     if (location.pathname.replace(/^\//, '') == this.pathname.replace(/^\//, '') && location.hostname == this.hostname) {
       var target = $(this.hash);
       if (target.length) {
