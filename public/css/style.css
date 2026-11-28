@@ -522,6 +522,44 @@ body.mobile-nav-active #mobile-nav-toggle {
   padding-bottom: 15px;
 }
 
+/* Móviles reales (suelo práctico ~320–360 CSS px). No hace falta pelear 310px de DevTools. */
+@media (max-width: 480px) {
+  html,
+  body {
+    max-width: 100%;
+    overflow-x: hidden;
+  }
+
+  #header,
+  #header .container-fluid {
+    max-width: 100%;
+    width: 100%;
+    box-sizing: border-box;
+  }
+
+  #header #logo img {
+    max-width: min(150px, 48vw);
+    height: auto;
+  }
+
+  #mobile-nav-toggle {
+    margin: 14px 10px 0 0;
+  }
+
+  .section-header h3 {
+    font-size: 20px;
+    letter-spacing: 0;
+    overflow-wrap: anywhere;
+    padding-left: 0.25rem;
+    padding-right: 0.25rem;
+  }
+
+  .container {
+    padding-left: 12px;
+    padding-right: 12px;
+  }
+}
+
 .section-header h3::before {
   content: '';
   position: absolute;
