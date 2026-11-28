@@ -134,14 +134,14 @@ body {
 
 /* MAIN CONTENT */
 .main-content {
-  padding: 22px 20px;
+  padding: 20px 20px 18px;
   background: #ffffff;
 }
 
 .header-main {
   border-bottom: 2px solid var(--border-color);
   padding-bottom: 8px;
-  margin-bottom: 14px;
+  margin-bottom: 12px;
 }
 
 .header-main h1 {
@@ -159,7 +159,7 @@ body {
 }
 
 .section {
-  margin-bottom: 14px;
+  margin-bottom: 12px;
 }
 
 .section-title {
@@ -171,7 +171,7 @@ body {
   display: flex;
   align-items: center;
   gap: 6px;
-  margin-bottom: 8px;
+  margin-bottom: 7px;
 }
 
 .section-title i {
@@ -179,14 +179,15 @@ body {
 }
 
 .summary-text {
-  font-size: 0.78rem;
+  font-size: 0.76rem;
   color: var(--text-main);
   text-align: justify;
+  line-height: 1.36;
 }
 
 /* EXPERIENCE */
 .experience-item {
-  margin-bottom: 11px;
+  margin-bottom: 10px;
 }
 
 .exp-header {
@@ -223,14 +224,15 @@ body {
 
 .exp-bullets li {
   margin-bottom: 3px;
+  line-height: 1.32;
 }
 
 .tech-stack-used {
   margin-top: 4px;
-  padding: 4px 8px;
+  padding: 3px 7px;
   background: var(--accent-light) !important;
   border-radius: 4px;
-  font-size: 0.7rem;
+  font-size: 0.68rem;
   color: var(--primary);
   -webkit-print-color-adjust: exact !important;
   print-color-adjust: exact !important;

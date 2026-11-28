@@ -15,8 +15,8 @@
 */
 window.cvData = {
     nombre: 'Pedro Jesús Bazó Canelón',
-    titulo_profesional: 'Desarrollador Backend | Full-Stack',
-    perfil_profesional: 'Ingeniero y Desarrollador de Software enfocado en el backend con sólida trayectoria en el ecosistema PHP / Laravel y desarrollo web full-stack. Especializado en el diseño de APIs RESTful, optimización de bases de datos relacionales complejas y mantenimiento de código en entornos de producción. Destaco por una sólida capacidad analítica y lógica de programación estructurada, con experiencia práctica en entornos contenerizados con Docker, despliegues en la nube con AWS y metodologías ágiles (Scrum).',
+    titulo_profesional: 'Senior Backend | Full-Stack',
+    perfil_profesional: 'Ingeniero de Software Senior orientado a backend y entrega en producción. Núcleo sólido en PHP/Laravel, Vue.js, SQL y AWS; en Mobentis (Asturias) aporto Node.js/Express y Angular con un flujo AI-driven (Cursor, agentes y MCP). Experiencia liderando juniors, modernizando legado y estabilizando sistemas críticos. Perfil resolutivo: autonomía, criterio técnico y foco en convertir requisitos de negocio en software fiable y mantenible.',
     especialidades_impacto: [
         {
             nombre: "Rol & Especialidad",
@@ -25,12 +25,12 @@ window.cvData = {
         },
         {
             nombre: "Entorno de Trabajo",
-            descripcion: "Windows 11 WSL2 (Ubuntu 24.04) • VS Code • Docker Desktop",
+            descripcion: "Windows 11 WSL2 (Ubuntu) • Cursor / VS Code • Docker Desktop",
             icono: "fa-solid fa-laptop-code"
         },
         {
             nombre: "Flujo de Trabajo con IA",
-            descripcion: "Prompt Engineering avanzado con LLMs (Claude, ChatGPT, Gemini, DeepSeek) para refactorización, scripts DevOps y optimización SQL.",
+            descripcion: "Cursor + agentes y MCP; entrega con prompts estructurados y cierre con curl, tests y ataque controlado al propio desarrollo.",
             icono: "fa-solid fa-wand-magic-sparkles"
         }
     ],
@@ -45,19 +45,17 @@ window.cvData = {
     url_video_cv: 'https://www.youtube.com/watch?v=1zjclNAMbvA&t=42s',
     url_portafolio: 'https://petrix12.github.io/cvpetrix2022/cv/cv.html#proyectos',
     tech_skills: [
-        'PHP 8.x', 
-        'Laravel', 
-        'Node.js',
-        'Vue.js (Opt/Comp)', 
-        'APIs RESTful', 
-        'MySQL | MS SQL', 
-        'Docker | Compose', 
-        'AWS (S3, EC2, RDS, SES)', 
-        'Git | GitHub', 
-        'Postman', 
-        'Linux (WSL2 Ubuntu)', 
-        'Clean Code | SOLID', 
-        'JavaScript | jQuery'
+        'PHP 8.x | Laravel',
+        'Node.js | Express',
+        'Vue.js | Angular',
+        'APIs RESTful',
+        'MySQL | MS SQL',
+        'Docker | AWS',
+        'Cursor | MCP',
+        'Git | GitHub',
+        'Clean Code | SOLID',
+        'JavaScript | TypeScript',
+        'Linux (WSL2)'
     ],
     formacion: [
         {
@@ -83,15 +81,26 @@ window.cvData = {
     ],
     experiencia_profesional: [
         {
+            empresa: 'Mobentis Multisoft S.L.',
+            ubicacion_empresa: 'Parque Tecnológico de Asturias · Híbrido',
+            rol: 'Desarrollador Full-Stack',
+            periodo: 'Nov 2026 – Actualidad',
+            funciones: [
+                'Desarrollo full-stack en producto B2B (movilidad comercial / fuerza de ventas) con Node.js/Express y Angular',
+                'Entrega con Cursor/agentes y MCP propio; cierre de tarea con curl en endpoints, tests unitarios/integridad e intento de romper el propio desarrollo',
+                'Defino alcance, reviso entregables y busco fallos/vulnerabilidades con ayuda de agentes'
+            ],
+            stack: 'Node.js, Express, Angular, Cursor, MCP, Git.'
+        },
+        {
             empresa: 'Klinikare',
             ubicacion_empresa: 'Guadalajara, España · Remoto',
             rol: 'Desarrollador Full-Stack',
             periodo: 'Sep 2024 – Abr 2026',
             funciones: [
-                'Mantenimiento avanzado, diagnóstico de incidencias complejas y refactorización de código en plataformas en producción',
-                'Optimización de consultas relacionales y depuración de lógica de negocio en MySQL y MS SQL Server mediante Eloquent ORM',
-                'Contenerización de entornos locales con Docker / Compose e integración de servicios AWS (EC2, S3, RDS, SES, ECR, ECS)',
-                'Mantenimiento de interfaces con JavaScript/jQuery y análisis puntual de arquitectura sobre Symfony'
+                'Mantenimiento y refactorización en producción; optimización SQL (MySQL/MS SQL) y lógica de negocio en Laravel/Eloquent',
+                'Docker/Compose e integración AWS (EC2, S3, RDS, SES, ECR, ECS); interfaces jQuery y análisis puntual Symfony',
+                'Automatización del entorno local (scripts, comandos y montaje de BD) con herramienta propia en Lazarus'
             ],
             stack: 'PHP, Laravel, Symfony, MySQL, MS SQL, Docker, AWS, jQuery, Git, Jira.'
         },
@@ -101,9 +110,8 @@ window.cvData = {
             rol: 'Desarrollador Full-Stack',
             periodo: 'Mar 2023 – Sep 2024',
             funciones: [
-                'Desarrollo backend en Laravel participando en proyectos bajo arquitecturas monolíticas y microservicios',
-                'Implementación de interfaces frontend modernas utilizando Vue.js (Options API & Composition API)',
-                'Construcción de consultas SQL complejas, optimización de base de datos y gestión de almacenamiento en AWS S3'
+                'Backend Laravel (monolito y microservicios) y frontend Vue.js (Options & Composition API)',
+                'Consultas SQL complejas, optimización de BD y almacenamiento en AWS S3'
             ],
             stack: 'Laravel, Vue.js, MySQL, Docker, AWS (S3|EC2), Git, Trello.'
         },
@@ -113,127 +121,131 @@ window.cvData = {
             rol: 'Lead Backend Developer | Full-Stack',
             periodo: 'Ago 2019 – Mar 2023',
             funciones: [
-                'Diseño y desarrollo desde cero de la plataforma core del negocio sobre Laravel y Vue.js, liderando un equipo de 2 devs junior',
-                'Construcción y consumo de APIs RESTful, integración con bases de datos MySQL y despliegue en nube (AWS, GCP, DigitalOcean)',
-                'Modernización de procesos operativos sustituyendo herramientas heredadas por arquitecturas web escalables'
+                'Plataforma core desde cero en Laravel/Vue; liderazgo de 2 juniors; APIs REST y MySQL',
+                'Modernización de legado a web escalable; despliegue multi-cloud (AWS, GCP, DigitalOcean)',
+                'Sistema convertido en columna vertebral operativa de la empresa (aún en uso)'
             ],
             stack: 'Laravel, Vue.js, PHP, MySQL, JavaScript, AWS (S3, SES), GCP, Git, Trello.'
         },
         {
             empresa: 'PDVSA & UGMA',
-            ubicacion_empresa: 'Anzoátegui / Caracas, Venezuela · Presencial',
+            ubicacion_empresa: 'Venezuela · Presencial',
             rol: 'Analista de Sistemas & Automatización / Docente',
             periodo: '2006 – 2021',
             funciones: [
-                'Desarrollo de herramientas de software interno para gestión presupuestaria utilizando VB6, VBA, Delphi, MySQL y SQL Server',
-                'Profesor universitario de Lógica de Programación, Estructuras de Datos y Programación Orientada a Objetos'
+                'Software interno de gestión presupuestaria (VB6, VBA, Delphi, MySQL, SQL Server)',
+                'Docencia universitaria de lógica, estructuras de datos y programación orientada a objetos'
             ]
-        }                
+        }
     ],
     principios: [
         {
             titulo: 'Buenas Prácticas',
-            descripcion: 'Aplicación de principios SOLID, patrón MVC, código limpio y validación de APIs con Postman.'
+            descripcion: 'SOLID, MVC, código limpio; APIs probadas (curl) y revisión crítica de lo generado con IA.'
         },
         {
-            titulo: 'Entorno Local',
-            descripcion: 'Configuración ágil de entornos de desarrollo basados en Windows 11 con WSL2 (Ubuntu), VS Code y Docker.'
+            titulo: 'Entorno & IA',
+            descripcion: 'Cursor/agentes + MCP; tras implementar: tests, curl y ataque controlado al propio código para endurecer la entrega.'
+        },
+        {
+            titulo: 'Forma de trabajar',
+            descripcion: 'Autonomía con comunicación clara, foco en producción estable y mejora continua del flujo de desarrollo.'
         }
     ],
     atencion_carte_presentacion: 'Equipo de Selección / Dirección Técnica',
     saludo_carte_presentacion: 'Estimado/a responsable de selección y equipo técnico,',
     cuerpo_carte_presentacion: [
         'Me pongo en contacto con ustedes para presentar mi candidatura con una propuesta clara: aportar solidez inmediata en las tecnologías que domino y una capacidad de adaptación acelerada ante cualquier reto técnico que el equipo requiera.',
-        'Como desarrollador Senior con un perfil fuertemente orientado al backend y la arquitectura web, mi núcleo de mayor soltura se encuentra en el ecosistema <strong>PHP / Laravel</strong> (con más de 7 proyectos comerciales, varios desarrollados desde cero), <strong>Vue.js</strong> (Options y Composition API) y la gestión de bases de datos relacionales complejas (<strong>MySQL y SQL Server</strong>). Adicionalmente, cuento con experiencia práctica en la contenerización de entornos locales con <strong>Docker (WSL2)</strong> y la integración de servicios cloud en <strong>AWS</strong> (EC2, S3, RDS, SES).',
-        'Más allá de mi stack principal, mi verdadera fortaleza radica en una <strong>sólida base lógica y analítica</strong> acumulada a lo largo de mi trayectoria. Entiendo el desarrollo no como el dominio rígido de una herramienta concreta, sino como la resolución eficiente de problemas mediante patrones limpios (SOLID, MVC), refactorización de código legado y buenas prácticas de ingeniería.',
-        'En mi día a día, integro modelos de <strong>Inteligencia Artificial (Claude, ChatGPT, Gemini, DeepSeek)</strong> mediante <em>prompt engineering</em> estructurado. Esto me permite utilizar la IA como un multiplicador de productividad: acelerando el diagnóstico de bugs, la optimización de consultas complejas y, sobre todo, permitiéndome <strong>reducir a días la curva de aprendizaje</strong> de tecnologías adyacentes como Node.js, React o bases de datos NoSQL, por las cuales siento un genuino interés técnico.',
-        'Busco incorporarme a un equipo donde la calidad del software, el trabajo colaborativo (Scrum) y la mentalidad resolutiva sean la prioridad. Agradezco sinceramente el tiempo dedicado a evaluar mi candidatura y quedo a su entera disposición para mantener una conversación técnica.'
+        'Como desarrollador Senior orientado a backend y arquitectura web, mi núcleo de mayor soltura está en <strong>PHP / Laravel</strong> (+7 proyectos comerciales, varios desde cero), <strong>Vue.js</strong> y bases relacionales (<strong>MySQL / SQL Server</strong>), con <strong>Docker</strong> y <strong>AWS</strong> (EC2, S3, RDS, SES). En <strong>Mobentis</strong> (Asturias) trabajo además con <strong>Node.js/Express</strong> y <strong>Angular</strong>.',
+        'Más allá del stack, mi fortaleza es una <strong>base lógica y analítica</strong> sólida: resuelvo problemas con patrones limpios (SOLID, MVC), refactorización de legado y criterio de ingeniería en producción.',
+        'En el día a día uso <strong>Cursor con agentes</strong> y, cuando aporta, un <strong>MCP</strong> para dar contexto real de base de datos a la IA. No me quedo en generar código: cierro con <strong>curl</strong>, tests y un pase de “intentar romper” lo entregado. La IA multiplica velocidad; yo defino alcance, reviso y valido calidad.',
+        'Busco un equipo donde primen calidad de software, colaboración y mentalidad resolutiva. Gracias por valorar mi candidatura; quedo a disposición para una conversación técnica.'
     ],
     resumen_ejecutivo: [
         {
             nombre: 'Rol Principal',
-            descripcion: 'Desarrollador Web Full-Stack (Especializado en Backend)'
+            descripcion: 'Senior Backend / Full-Stack (núcleo Laravel + Vue; Node/Angular en curso)'
         },
         {
             nombre: 'Core Stack',
-            descripcion: 'PHP 8.x (Laravel) + JavaScript (Vue.js) + MySQL/MariaDB + AWS + Docker'
+            descripcion: 'PHP 8.x (Laravel) + Vue.js + MySQL/MS SQL + AWS + Docker · Node/Express + Angular (Mobentis)'
         },
         {
             nombre: 'Entorno de Trabajo',
-            descripcion: 'Windows 11 WSL2 (Ubuntu 24.04), VS Code, Git/GitHub, Docker Desktop'
+            descripcion: 'Windows 11 WSL2 (Ubuntu), Cursor / VS Code, Git/GitHub, Docker Desktop'
         },
         {
             nombre: 'Flujo con IA',
-            descripcion: 'Prompt Engineering avanzado, uso diario de LLMs (Claude, ChatGPT, Gemini, DeepSeek) para refactorización, scripts DevOps y optimización de consultas SQL'
+            descripcion: 'Cursor + agentes + MCP; cierre con curl, tests e intento de romper lo entregado (hardening asistido)'
         },
     ],
     core_stack: [
         {
             nombre: 'Laravel (PHP)',
             nivel: 'Alto',
-            descripcion: '5+ años de experiencia (2020-actualidad). +7 proyectos profesionales (+2 desde cero). Dominio de arquitecturas MVC monolíticas y APIs RESTful'
+            descripcion: '5+ años (2020–actualidad). +7 proyectos profesionales (+2 desde cero). MVC monolítico y APIs RESTful'
         },
         {
             nombre: 'Vue.js (JavaScript)',
             nivel: 'Alto',
-            descripcion: 'Options API & Composition API. Framework preferido para SPAs dinámicas e integración backend'
+            descripcion: 'Options API & Composition API. Framework preferido para SPAs e integración backend'
         },
         {
             nombre: 'Bases de Datos Relacionales',
             nivel: 'Alto',
-            descripcion: 'MySQL / MariaDB (diseño relacional, consultas complejas, índices). MS SQL Server (optimización de queries)'
+            descripcion: 'MySQL / MariaDB (diseño, SQL complejo, índices). MS SQL Server (optimización de queries)'
         },
         {
             nombre: 'DevOps & Cloud',
             nivel: 'Intermedio-Alto',
-            descripcion: 'AWS (EC2, S3, RDS, SES, ECR, ECS, IAM). Docker / Docker Compose local diario sobre WSL2. Git & GitHub'
+            descripcion: 'AWS (EC2, S3, RDS, SES, ECR, ECS, IAM). Docker Compose diario en WSL2. Git & GitHub'
         }
     ],
-    stack_secundario_comentario: 'Tecnologías conocidas o trabajadas previamente. Capacidad de despliegue productivo en pocos días gracias a bases lógicas e IA.',
+    stack_secundario_comentario: 'Tecnologías en uso o trabajadas. Capacidad de despliegue productivo rápido gracias a bases lógicas e IA.',
     stack_secundario: [
+        {
+            nombre: 'Node.js / Express.js',
+            nivel: 'En consolidación',
+            descripcion: 'Uso profesional actual en Mobentis (producto B2B) con Cursor, agentes y MCP sobre BD'
+        },
+        {
+            nombre: 'Angular',
+            nivel: 'En consolidación',
+            descripcion: 'Frontend del proyecto actual en Mobentis; base previa con cursos y frameworks similares'
+        },
         {
             nombre: 'Symfony',
             nivel: 'Básico-Intermedio',
-            descripcion: 'Mantenimiento de proyectos existentes, diagnóstico de incidencias y refactorización puntual'
+            descripcion: 'Mantenimiento de proyectos existentes (p. ej. Mautic), diagnóstico y refactor puntual'
         },
         {
-            nombre: 'Node.js / Express.js',
+            nombre: 'Frontend / NoSQL',
             nivel: 'Básico-Intermedio',
-            descripcion: 'Proyectos personales y cursos. Sin despliegue productivo a gran escala'
-        },
-        {
-            nombre: 'Frontend Adicional',
-            nivel: 'Básico-Intermedio',
-            descripcion: 'TypeScript (nivel intermedio sintáctico), React.js (proyectos sencillos y revisión de código), Tailwind CSS, Bootstrap'
-        },
-        {
-            nombre: 'NoSQL & Cache',
-            nivel: 'Básico',
-            descripcion: 'MongoDB (conceptos base/documentos), Redis (comandos de consola para caché en RAM)'
+            descripcion: 'TypeScript práctico, React (proyectos/revisión), Tailwind/Bootstrap; MongoDB y Redis básicos'
         }
     ],
     limites_tecnicos: [
         {
             nombre: 'Backend',
-            descripcion: 'Nest.js, FastAPI, Spring Boot (test puntual 2022), .NET/C# (sin dev directo), Go, Ruby'
+            descripcion: 'Nest.js, FastAPI, Spring Boot (test 2022), .NET/C# (sin dev directo), Go, Ruby'
         },
         {
             nombre: 'Frontend / Frameworks',
-            descripcion: 'Angular (principiante), Svelte/SvelteKit, Next.js / Nuxt.js (estudio previo sin práctica reciente)'
+            descripcion: 'Svelte/SvelteKit; Next.js / Nuxt.js (estudio previo sin práctica reciente). Angular: en consolidación vía Mobentis'
         },
         {
             nombre: 'Bases de Datos & Móvil',
-            descripcion: 'PostgreSQL (domino SQL estándar, sin administración directa DB), Mobile Nativo (React Native, Swift, Kotlin)'
+            descripcion: 'PostgreSQL (SQL estándar, poca admin directa), Mobile nativo (React Native, Swift, Kotlin)'
         }
     ],
     arquitectura_idiomas: [
         {
             nombre: 'Arquitecturas',
-            descripcion: 'Dominio completo de MVC y APIs RESTful. Comprensión teórica sólida de DDD y Arquitectura Hexagonal'
+            descripcion: 'Dominio de MVC y APIs RESTful. Base teórica de DDD y Arquitectura Hexagonal'
         },
         {
             nombre: 'Idiomas',
-            descripcion: 'Español (Nativo) | Inglés (B1 Técnico: lectura fluida de documentación técnica, código y commits)'
+            descripcion: 'Español (Nativo) | Inglés (A2 / lectura técnica de docs, código y commits)'
         },
     ],
 
