@@ -1,4 +1,4 @@
-Vamos a investigar sobre la empresa DACERO Gijón (http://www.dacero.com), la intención aquí es conseguir alguna forma de auto postularme, bien sea mediante:
+Vamos a investigar sobre la empresa Capgemini (https://www.capgemini.com), la intención aquí es conseguir alguna forma de auto postularme, bien sea mediante:
 - email.
 - alguna link de esos que dice "trabaja con nosotros", "talento" o algo por el estilo.
 - por LinkedIn, WhatsApp o alguna otra forma de llegarle.
