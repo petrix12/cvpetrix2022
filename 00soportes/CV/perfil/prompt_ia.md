@@ -155,6 +155,15 @@
 + En el frontend, asumí el reto de trabajar con código heredado en jQuery, adaptándome con éxito a arquitecturas tradicionales.
 + Por último, impulsado por la búsqueda de eficiencia, desarrollé de forma autónoma una herramienta en Lazarus (Pascal) para automatizar la ejecución de scripts, la gestión de comandos repetitivos y el montaje de bases de datos en entornos locales, optimizando sensiblemente la productividad. Además, amplié mi visión del ecosistema PHP analizando la estructura y los patrones de Symfony.
 
+### Mobentis
++ Desde noviembre de 2026 hasta la fecha, en Mobentis Multisoft S.L., en el Parque Tecnológico de Asturias (Llanera), modalidad híbrida. El proyecto en el que he trabajado hasta esta última semana usa este stack:
+    * Node.js
+    * Express
+    * Angular
+    * Cursor, con agentes de IA
+    * Un servidor MCP propio para que el agente consulte la base de datos
++ En síntesis, es mi primera experiencia profesional sostenida en Node.js/Express y en Angular. Las tareas tienen dificultad real de lógica de negocio. Mi forma de trabajarlas es con Cursor: escribo prompts muy descriptivos (rol, contexto, restricciones y resultado esperado) y le di al agente un MCP para que lea el esquema y los datos con libertad, en lugar de trabajar a ciegas. Con ese acceso, la calidad del código que entrega el agente es alta y, hasta ahora, no he tenido que intervenir a mano en el código. Cuando la tarea está implementada, no doy por cerrado el trabajo: pido a los agentes que me ayuden a probar endpoints (normalmente con curl), a escribir o completar tests unitarios y de integridad, y a intentar romper la aplicación para detectar fallos y vulnerabilidades. El criterio sigue siendo mío: defino alcance, reviso y mantengo el contexto del proyecto. Sigo en la empresa y, a la vez, abierto a otras ofertas porque la retribución queda por debajo de lo que corresponde a mi categoría.
+
 ---
 ## ⚠️ REGLAS Y RESTRICCIONES EXCLUSIVAS (FILTROS ELIMINATORIOS)
 Tómate estas limitaciones como criterios estrictos de descarte al evaluar las ofertas:
@@ -165,8 +174,8 @@ Tómate estas limitaciones como criterios estrictos de descarte al evaluar las o
    - Mi manejo de Python se limita estrictamente a la creación de scripts de automatización y herramientas locales.
    - **Descarte automático:** NO soy desarrollador backend en Python. Descarta o califica como **Apto: No** cualquier puesto que exija Python como lenguaje backend principal o requiera frameworks como Django, FastAPI o Flask.
 3. **Stack Principal:**
-   - **Backend:** PHP (Laravel) y Node.js.
-   - **Frontend:** Vue.js (principal) y JavaScript/jQuery.
+   - **Backend:** PHP (Laravel), con soltura de senior. Node.js/Express: en uso profesional actual en Mobentis; antes solo lo había revisado y estudiado, sin la fluidez de quien lo escribe a diario a mano.
+   - **Frontend:** Vue.js (principal, Options API y Composition API) y JavaScript/jQuery. Angular: lo estoy trabajando ahora en Mobentis a través de agentes en Cursor; mi dominio escribiendo Angular a mano sigue siendo de principiante.
 
 ---
 ## Pregunta para IA
@@ -191,7 +200,7 @@ A continuación intentaré reflejar mis conocimientos reales hasta la fecha de h
 ### Backend
 1. **Laravel**: tengo mucha experiencia con el, profesionalmente lo he trabajado en más de 7 proyectos, y por lo menos 2 los he creado desde cero, y he realizado muchisimos cursos online, más de 250 horas, lo uso más o menos desde el 2020, me siento muy comodo trabajando con el.
 2. **Symfony**: entre el 2025 y 2026 mantuve una aplicación llamada Mautic desarrollada en Symfony, hice uno que otro curso para familiarizarme con el, no considero que tenga un nivel experto ni avanzado en este framework, ya que no he desarrollado profesionalmente ningún proyecto con el. Creo que conozco lo básico, quizás intermedio, pero no creo que tenga problemas si me llegase a tocas trabajar con el de forma profesional.
-4. **Node.js**: entre el año 2021 y 2022 revise un proyecto construido en Node y Express y he realizado varios cursos online sobre el, realmente me gusta, y me parece muy amigable, pero nunca he desarrollado profesionalmente nada con el. No tengo la fluides de un senior, pero lo podría dominar en poco tiempo. Nunca he trabajado con Nest.js y Next.js.
+4. **Node.js**: entre el año 2021 y 2022 revise un proyecto construido en Node y Express y he realizado varios cursos online sobre el, realmente me gusta, y me parece muy amigable. Desde noviembre de 2026 lo trabajo de forma profesional en Mobentis (Node/Express), dirigiendo agentes de Cursor con prompts detallados y un MCP de acceso a la base de datos. Todavía no he tenido que corregir ese código a mano, así que no tengo la fluidez de un senior escribiendo Node solo. Nunca he trabajado con Nest.js ni Next.js.
 5. **Spring Boot**: en una ocasión construi un pequeño proyecto en este framework, por el año 2022, solamente para probar y ver que tal. Esa es toda mi experiencia.
 6. **.NET**: nunca he trabajado con esta tecnología directamente, pero en una ocasión trabaje en un proyecto Laravel, que se integraba a un proyecto .NET, pero lo más que me afecto, fue que tuve que trabajar y optimizar query en MS SQL.
 7. **Python**: he realizado muchos script en python, pero nunca he trabajado en **FastAPI** y solo en una ocasión experimente con **Django** como en el 2021, el cual me parecio interesante, pero eso es todo.
@@ -202,7 +211,7 @@ A continuación intentaré reflejar mis conocimientos reales hasta la fecha de h
 Dominio de Framework de JavaScript:
     1. **Vue.js**: considero que lo manejo muy bien, tanto en Option API como en Composition API, no puedo negar que es el framework de javascript que más me agrada, y con el que más comodo me siento trabajando, realmente me encanta.
     2. **React.js**: en una ocasión me toco revisar un proyecto en donde estaba presente este framework, quisiera decir que tengo mucha soltura en este, pero no es así, sin embargo lo he estudiado, y he construido proyectos sencillos para conocerlo, y me parece bastante agradable, creo que me gusta tanto como Vue.js. Considero que tengo un buen dominio de este.
-    3. **Angular**: he realizado uno que otro curso online para conocerlo, me parece también muy bueno, pero profesionalmente lo he tocado, mi nivel aquí sería de principiante, pero considero que lo podría dominar agilmente en poco tiempo, dado la base que tengo con framework similares.
+    3. **Angular**: he realizado uno que otro curso online para conocerlo y, desde noviembre de 2026, lo trabajo a diario en Mobentis en el frontend del mismo proyecto (Node/Express + Angular), también con agentes de Cursor. Mi nivel escribiéndolo a mano sigue siendo de principiante; la entrega profesional va por el flujo de agentes, no por edición directa. Considero que lo podría dominar con agilidad en poco tiempo, dada la base que tengo con frameworks similares.
     4. **Svelte**: nunca lo he tocado, pero he escuchado muy buenos comentarios de el.
     5. **jQuery**: he trabajado con el profesionalmente, tengo muy claro que en su momento aportó mucho al desarrollo web, pero honestamente creo que frente a los framework modernos no tiene nada que hacer. Tengo que reconocer que me incomoda un poco trabajar con el.
 + En cuanto a los meta frameworks, entre el 2021 y 2022 estudie Nuxt.js y Next.js, y SvelteKit si que nunca lo he tocado. Realmente no me preocupa trabajar con ninguno de ellos a pesar que no recuerdo muy bien como su usan.
@@ -236,6 +245,8 @@ Dominio de Framework de JavaScript:
 ### Uso de IA (LLS)
 + Hago uso frecuente de las que considero las principales IA para consultar, revisar y mejorar mi código, como Gemini, ChatGPT, Claude, Grok, Perplexity y DeepSeek. He realizado ensayos con proyectos para integrar la IA en estos, consumiendo API de determinados modelos, para procesar tanto entradas de usuarios como respuestas obtenidas en consolas para su posterior interpretación. 
 Considero que puedo construir buenos prompt definiendo muy bien su rol, y proporcianando el contexto necesario para obtener una respuesta eficiente.
++ En Mobentis el flujo diario es Cursor con agentes. Para las tareas de cierta dificultad les doy un prompt cerrado y un MCP que les abre la base de datos. Con eso el resultado es sólido y aún no he necesitado retocar el código a mano.
++ Tras implementar, uso los mismos agentes para cerrar calidad: pruebas de endpoints con curl, tests unitarios y de integridad, y un pase adversarial (intentar romper lo desarrollado) para localizar fallos y vulnerabilidades antes de dar la tarea por hecha.
 
 ### Framework de CSS
 + Honestamente no conozco ninguno que me parezca realmente complicado, he trabajado y explorado muchos, pero los que más recuerdo son Bootstrap, Tailwind CSS, Materialize y Ant Design.

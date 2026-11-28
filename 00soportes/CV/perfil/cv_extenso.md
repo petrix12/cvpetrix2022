@@ -268,6 +268,7 @@ Dominio de Framework de JavaScript:
 ### Uso de IA (LLS)
 + Hago uso frecuente de las que considero las principales IA para consultar, revisar y mejorar mi código, como Gemini, ChatGPT, Claude, Grok, Perplexity y DeepSeek. He realizado ensayos con proyectos para integrar la IA en estos, consumiendo API de determinados modelos, para procesar tanto entradas de usuarios como respuestas obtenidas en consolas para su posterior interpretación. 
 Considero que puedo construir buenos prompt definiendo muy bien su rol, y proporcianando el contexto necesario para obtener una respuesta eficiente.
++ En el flujo actual (Cursor + agentes, p. ej. en Mobentis, modalidad híbrida) no me limito a generar código: después pido ayuda para probar endpoints (curl), tests unitarios/de integridad e intentar romper lo desarrollado para detectar fallos y vulnerabilidades, endureciendo la entrega antes de darla por cerrada.
 
 ### Framework de CSS
 + Honestamente no conozco ninguno que me parezca realmente complicado, he trabajado y explorado muchos, pero los que más recuerdo son Bootstrap, Tailwind CSS, Materialize y Ant Design.
