@@ -279,6 +279,9 @@ body {
 
   .sidebar {
     background-color: #1e293b !important;
+    padding-top: 18px;
+    padding-bottom: 18px;
+    gap: 10px;
     -webkit-print-color-adjust: exact !important;
     print-color-adjust: exact !important;
   }
