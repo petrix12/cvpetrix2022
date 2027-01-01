@@ -521,7 +521,10 @@ export default createStore({
 					cargo: 'Desarrollo multi-stack asistido por IA',
 					descripcion: 'En mis últimos proyectos he trabajado con Node.js/Express y Angular, y con React.js en el frontend. Con apoyo de Cursor y agentes he abordado tareas de integración entre frontend, backend, bases de datos, almacenamiento y servidores remotos; también he usado Docker y RDP.',
 					empresa: 'Proyectos recientes',
-					imagen: null,
+					imagen: 'img/experiencias/20.png',
+					imagen_alt: 'Persona usando un portátil con una ilustración de inteligencia artificial',
+					logotipo: 'img/logos/mobentis.png',
+					logotipo_alt: 'Logo de Mobentis',
 					logos: []
 				},
 				{

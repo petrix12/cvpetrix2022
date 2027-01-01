@@ -22,8 +22,19 @@
 						:data-wow-delay="estiloCard(item + 1)"
 					>
 						<div class="about-col">
-							<div v-if="experiencia.imagen !== null" class="img">
-								<img :src="experiencia.imagen || `img/experiencias/${experiencia.id}.png`" :alt="`Imagen ${experiencia.cargo}`" class="img-fluid">
+							<div
+								v-if="experiencia.imagen !== null"
+								class="img"
+								:class="{ 'experience-image-with-logo': experiencia.logotipo }"
+							>
+								<img
+									:src="experiencia.imagen || `img/experiencias/${experiencia.id}.png`"
+									:alt="experiencia.imagen_alt || `Imagen ${experiencia.cargo}`"
+									class="img-fluid"
+								>
+								<span v-if="experiencia.logotipo" class="experience-logo-badge">
+									<img :src="experiencia.logotipo" :alt="experiencia.logotipo_alt || `Logo de ${experiencia.empresa}`">
+								</span>
 							</div>
 							<div v-else class="experience-placeholder" aria-hidden="true">
 								<span>&lt;/&gt;</span>
@@ -134,8 +145,42 @@ export default {
 	position: relative;
 }
 
+#experiencia .about-col .experience-image-with-logo {
+	aspect-ratio: 16 / 9;
+	overflow: hidden;
+}
+
+#experiencia .about-col .experience-image-with-logo > .img-fluid {
+	width: 100%;
+	height: 100%;
+	object-fit: cover;
+}
+
 #experiencia .about-col .img img {
 	border-radius: 4px 4px 0 0;
+}
+
+.experience-logo-badge {
+	position: absolute;
+	top: 10px;
+	left: 10px;
+	z-index: 1;
+	display: flex;
+	align-items: center;
+	max-width: calc(100% - 20px);
+	padding: 4px 8px;
+	border: 1px solid rgba(15, 23, 42, 0.08);
+	border-radius: 4px;
+	background: rgba(255, 255, 255, 0.96);
+	box-shadow: 0 2px 8px rgba(15, 23, 42, 0.16);
+}
+
+.experience-logo-badge img {
+	width: auto;
+	height: 24px;
+	max-width: 120px;
+	object-fit: contain;
+	border-radius: 0 !important;
 }
 
 .experience-placeholder {
