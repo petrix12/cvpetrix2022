@@ -12,8 +12,8 @@
                         <p>Experiencia profesional en desarrollo web desde</p>
                     </div>
                     <div class="col-lg-6 col-6 text-center">
-                        <span>{{ facts.proyectosActuales }}</span>
-                        <p>Proyectos actuales con stacks distintos</p>
+                        <span>{{ facts.proyectosRecientes }}</span>
+                        <p>Proyectos recientes con stacks distintos</p>
                     </div>
                 </div>
                 <div class="facts-img">

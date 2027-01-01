@@ -4,7 +4,7 @@
 + Desarrollador de software | Integración full-stack y entrega asistida por IA
 
 + **Experiencia profunda**: PHP | Laravel | Vue.js | MySQL/MariaDB | MS SQL Server | APIs REST | Docker | AWS
-+ **Experiencia profesional actual, asistida por IA**: Node.js/Express | Angular | PostgreSQL | RDP/servidores remotos
++ **Experiencia profesional reciente, asistida por IA**: Node.js/Express | Angular | React.js | PostgreSQL | RDP/servidores remotos
 + **Herramientas de entrega**: Cursor | agentes de IA | MCP | Git/GitHub | curl | tests
 + **Complementario**: Symfony (mantenimiento) | jQuery | Lazarus/Delphi | VBA/Excel | Python (scripts)
 + La experiencia asistida en otros stacks no equivale a seniority escribiendo manualmente cada tecnología.
@@ -12,7 +12,7 @@
 window.cvData = {
     nombre: 'Pedro Jesús Bazó Canelón',
     titulo_profesional: 'Desarrollador Full-Stack | Integración multi-stack · IA aplicada',
-    perfil_profesional: 'Desarrollador de software con experiencia profesional en productos web desde 2019 y una base sólida en PHP/Laravel, Vue.js, SQL, Docker y AWS. Mi fortaleza es entender e integrar frontend, backend, APIs, datos, almacenamiento e infraestructura. Desde el 16 de noviembre de 2026 trabajo en dos proyectos de Mobentis: uno con Node.js/Express y frontend Angular, y otro con frontend React.js. Me apoyo en Cursor, agentes y MCP para acelerar la implementación y validar entregas. Esta experiencia amplía mi capacidad de adaptación; no la presento como seniority manual en cada tecnología.',
+    perfil_profesional: 'Desarrollador de software con experiencia profesional en productos web desde 2019 y una base sólida en PHP/Laravel, Vue.js, SQL, Docker y AWS. Mi fortaleza es entender e integrar frontend, backend, APIs, datos, almacenamiento e infraestructura. En mis últimos proyectos he trabajado con Node.js/Express y frontend Angular, y con React.js en el frontend. Me he apoyado en Cursor, agentes y MCP para acelerar tareas y validar entregas. Esta experiencia amplía mi capacidad de adaptación; no la presento como seniority manual en cada tecnología.',
     especialidades_impacto: [
         {
             nombre: "Rol & Especialidad",
@@ -43,9 +43,9 @@ window.cvData = {
     tech_skills: [
         'Laravel | PHP',
         'Vue.js | JavaScript',
-        'Node.js | Express (actual con IA)',
-        'Angular (actual con IA)',
-        'React.js (actual con IA)',
+        'Node.js | Express (experiencia reciente con IA)',
+        'Angular (experiencia reciente con IA)',
+        'React.js (experiencia reciente con IA)',
         'MySQL | MariaDB | PostgreSQL',
         'MS SQL Server | APIs REST',
         'Docker | AWS',
@@ -78,16 +78,15 @@ window.cvData = {
     ],
     experiencia_profesional: [
         {
-            empresa: 'Mobentis Multisoft S.L.',
-            ubicacion_empresa: 'Parque Tecnológico de Asturias · Híbrido',
-            rol: 'Desarrollador Full-Stack',
-            periodo: '16 nov. 2026 – Actualidad',
+            empresa: 'Proyectos recientes',
+            rol: 'Desarrollo multi-stack asistido por IA',
+            periodo: 'Nov 2026',
             funciones: [
-                'Resuelvo tareas en dos proyectos: uno con Node.js/Express y frontend Angular, y otro con frontend React.js; utilizo Cursor/agentes y MCP con contexto de base de datos',
-                'Integro y diagnostico flujos entre frontend, backend, bases de datos y almacenamiento en servidores remotos; trabajo con consola y RDP',
-                'Valido entregas con pruebas de endpoints, tests unitarios y de integridad, y revisión de casos de fallo'
+                'En mis últimos proyectos he trabajado con Node.js/Express y frontend Angular, y con React.js en el frontend; me apoyo en Cursor, agentes y MCP con contexto de base de datos',
+                'He abordado tareas de integración entre frontend, backend, bases de datos, almacenamiento y servidores remotos, mediante consola y RDP',
+                'Participo en la validación con pruebas de endpoints, tests unitarios y de integridad, y revisión de casos de fallo'
             ],
-            stack: 'Node.js, Express, Angular y React.js (experiencia actual asistida), MySQL, MariaDB, PostgreSQL, MS SQL Server, Docker, RDP, Cursor, MCP, Git.'
+            stack: 'Node.js, Express, Angular y React.js (experiencia reciente asistida), MySQL, MariaDB, PostgreSQL, MS SQL Server, Docker, RDP, Cursor, MCP, Git.'
         },
         {
             empresa: 'Klinikare Digital Health',
@@ -152,8 +151,8 @@ window.cvData = {
     atencion_carte_presentacion: 'Equipo de Selección / Dirección Técnica',
     saludo_carte_presentacion: 'Estimado/a responsable de selección y equipo técnico,',
     cuerpo_carte_presentacion: [
-        'Mi propuesta combina una base técnica demostrada con capacidad de adaptación: tengo experiencia profunda en <strong>PHP/Laravel</strong>, <strong>Vue.js</strong>, SQL, Docker y AWS, y experiencia profesional actual en tareas multi-stack.',
-        'Desde el <strong>16 de noviembre de 2026</strong>, en <strong>Mobentis</strong>, trabajo en dos proyectos: uno con <strong>Node.js/Express</strong> y frontend Angular, y otro con frontend React.js, además de tareas con bases de datos y entornos remotos. Uso Cursor, agentes y MCP para aportar contexto y acelerar la implementación; distingo esta experiencia asistida de la especialización manual en cada framework.',
+        'Mi propuesta combina una base técnica demostrada con capacidad de adaptación: tengo experiencia profunda en <strong>PHP/Laravel</strong>, <strong>Vue.js</strong>, SQL, Docker y AWS, y experiencia profesional reciente en tareas multi-stack.',
+        'En mis últimos proyectos he trabajado con <strong>Node.js/Express</strong> y frontend Angular, y con frontend React.js, además de tareas con bases de datos y entornos remotos. Me he apoyado en Cursor, agentes y MCP para aportar contexto y acelerar la implementación; distingo esta experiencia asistida de la especialización manual en cada framework.',
         'Mi fortaleza transversal es entender cómo se conectan <strong>frontend, backend, APIs, bases de datos, almacenamiento e infraestructura</strong>, acotar el problema y seguir sus dependencias.',
         'Participo en la validación con pruebas de endpoints, tests y comprobaciones de casos de fallo. <strong>La IA acelera el trabajo; el alcance, el criterio y la aceptación de la entrega siguen siendo responsabilidad mía.</strong>',
         'Busco un equipo donde primen calidad de software, colaboración y mentalidad resolutiva. Inglés A2 (lectura técnica; sin fluidez oral). Gracias por valorar mi candidatura.'
@@ -161,11 +160,11 @@ window.cvData = {
     resumen_ejecutivo: [
         {
             nombre: 'Rol Principal',
-            descripcion: 'Integración full-stack; profundidad en Laravel + Vue y experiencia actual multi-stack asistida por IA'
+            descripcion: 'Integración full-stack; profundidad en Laravel + Vue y experiencia reciente multi-stack asistida por IA'
         },
         {
             nombre: 'Core Stack',
-            descripcion: 'Laravel/PHP + Vue + SQL + Docker/AWS; experiencia actual en Node/Express, Angular y PostgreSQL con agentes'
+            descripcion: 'Laravel/PHP + Vue + SQL + Docker/AWS; experiencia reciente en Node/Express, Angular, React y PostgreSQL con agentes'
         },
         {
             nombre: 'Entorno de Trabajo',
@@ -202,18 +201,18 @@ window.cvData = {
     stack_secundario: [
         {
             nombre: 'Node.js / Express.js',
-            nivel: 'Experiencia profesional actual, asistida por IA',
-            descripcion: 'Trabajo en tareas del producto con Cursor/agentes y MCP; aporto análisis de integración y validación. No equivale a seniority escribiendo todo el código manualmente'
+            nivel: 'Experiencia profesional reciente, asistida por IA',
+            descripcion: 'He trabajado en tareas de producto con Cursor/agentes y MCP; aporto análisis de integración y validación. No equivale a seniority escribiendo todo el código manualmente'
         },
         {
             nombre: 'Angular',
-            nivel: 'Experiencia profesional actual, asistida por IA',
-            descripcion: 'Frontend de uno de los proyectos actuales; no me presento como especialista autónomo en Angular'
+            nivel: 'Experiencia profesional reciente, asistida por IA',
+            descripcion: 'Frontend en proyectos recientes; no me presento como especialista autónomo en Angular'
         },
         {
             nombre: 'React.js',
-            nivel: 'Experiencia profesional actual, asistida por IA',
-            descripcion: 'Frontend de otro proyecto actual; no me presento como especialista autónomo en React'
+            nivel: 'Experiencia profesional reciente, asistida por IA',
+            descripcion: 'Frontend en proyectos recientes; no me presento como especialista autónomo en React'
         },
         {
             nombre: 'Symfony',
@@ -233,7 +232,7 @@ window.cvData = {
         },
         {
             nombre: 'Frontend / Frameworks',
-            descripcion: 'Angular: experiencia actual con agentes; aún no lo vendo como dominio manual autónomo. Svelte; Next/Nuxt sin práctica reciente'
+            descripcion: 'Angular: experiencia reciente con agentes; aún no lo vendo como dominio manual autónomo. Svelte; Next/Nuxt sin práctica reciente'
         },
         {
             nombre: 'Bases de Datos & Móvil',

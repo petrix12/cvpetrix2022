@@ -22,13 +22,13 @@ Uso Cursor y agentes de IA como herramientas de ejecución y aprendizaje acelera
 
 Entre 2006 y 2021 trabajé en PDVSA en funciones de ingeniería, planificación, sistemas y control presupuestario. Automaticé procesos e informes y desarrollé herramientas internas con VBA, VB6, Delphi, MySQL y SQL Server; también integré datos y procesos de negocio. Entre 2008 y 2015 impartí docencia universitaria de lógica de programación, estructuras de datos y programación orientada a objetos. Esta etapa aporta una perspectiva de procesos y datos que hoy aplico al desarrollo de software.
 
-## Lo que hago ahora
+## Experiencia reciente en distintos stacks
 
-Desde el **16 de noviembre de 2026** trabajo en **Mobentis Multisoft S.L.** y participo en tareas de desarrollo en dos proyectos: uno con Node.js/Express y frontend Angular, y otro con React.js en el frontend. Utilizo Cursor, agentes de IA y un servidor MCP que aporta contexto de la base de datos.
+En mis últimos proyectos he trabajado con Node.js/Express y frontend Angular, y con React.js en el frontend. Me he apoyado en Cursor, agentes de IA y un servidor MCP con contexto de base de datos.
 
-En este trabajo también he abordado tareas que cruzan frontend, backend, bases de datos y almacenamiento; trabajo con servicios y servidores remotos mediante consola y escritorio remoto (RDP), y con Docker. En el contexto de esas tareas he utilizado MySQL, MariaDB, PostgreSQL y MS SQL Server.
+En esos proyectos he abordado tareas que cruzan frontend, backend, bases de datos y almacenamiento. También he trabajado con servicios y servidores remotos mediante consola y escritorio remoto (RDP), Docker, MySQL, MariaDB, PostgreSQL y MS SQL Server.
 
-Mi contribución no consiste en afirmar que tengo el mismo dominio manual de todos esos stacks. Consiste en comprender el flujo de la aplicación, traducir el requisito en cambios acotados, dar contexto relevante a los agentes, seguir las dependencias entre componentes y comprobar que la solución funciona. Para cerrar las tareas participo en la validación de endpoints, pruebas unitarias y de integridad, y comprobaciones de casos de fallo.
+Mi contribución no consiste en afirmar que tengo el mismo dominio manual de todos esos stacks. Consiste en comprender el flujo de la aplicación, traducir el requisito en cambios acotados, dar contexto relevante a los agentes, seguir las dependencias entre componentes y comprobar que la solución funciona. Valido las entregas con pruebas de endpoints, pruebas unitarias y de integridad, y comprobaciones de casos de fallo.
 
 ## Capacidades y alcance
 
@@ -36,9 +36,9 @@ Mi contribución no consiste en afirmar que tengo el mismo dominio manual de tod
 |---|---|
 | Desarrollo web | Experiencia profesional desde 2019 en backend y full-stack; PHP/Laravel es mi núcleo de mayor profundidad. |
 | Frontend | Experiencia profesional con Vue.js (Options API y Composition API); JavaScript y mantenimiento de interfaces existentes. |
-| Node.js / Express | Experiencia profesional actual en tareas del producto, acelerada con agentes; no equivale a seniority escribiendo todo el código manualmente. |
-| Angular | Trabajo actual en el frontend de uno de los proyectos con Cursor/agentes; no me presento como especialista autónomo en Angular. |
-| React.js | Trabajo actual en el frontend de otro proyecto con Cursor/agentes; no me presento como especialista autónomo en React. |
+| Node.js / Express | Experiencia profesional reciente en tareas de producto, acelerada con agentes; no equivale a seniority escribiendo todo el código manualmente. |
+| Angular | Experiencia reciente en el frontend de proyectos con Cursor/agentes; no me presento como especialista autónomo en Angular. |
+| React.js | Experiencia reciente en frontend de proyectos con Cursor/agentes; no me presento como especialista autónomo en React. |
 | Bases de datos | Experiencia extensa con MySQL/MariaDB y consultas en MS SQL Server; uso reciente de PostgreSQL en el contexto de trabajo multi-stack. No afirmo especialización en administración de todos estos motores. |
 | Integración y arquitectura | Laravel MVC, APIs REST, aplicaciones monolíticas y servicios conectados. Buena comprensión de los límites entre frontend, backend, datos, almacenamiento e infraestructura. |
 | Infraestructura de desarrollo | Experiencia práctica con Docker y servicios AWS; interacción con servidores remotos por consola y RDP. |
@@ -66,4 +66,4 @@ En 2026 reedité y publiqué de forma independiente el libro de no ficción *La 
 
 ## Presentación breve
 
-> Mi experiencia principal está en Laravel, Vue y sistemas de datos, pero mi aportación va más allá de un framework. Entiendo cómo se relacionan frontend, backend, APIs, bases de datos, almacenamiento e infraestructura. En mi trabajo actual he aplicado esa base a tareas con Node.js/Express, Angular, React.js, varios motores SQL y entornos remotos, apoyándome en Cursor y agentes para acelerar la implementación. Yo defino y acoto el problema, aporto el contexto y participo en la validación; no confundo esa capacidad de adaptación con afirmar que soy especialista manual en cada tecnología.
+> Mi experiencia principal está en Laravel, Vue y sistemas de datos, pero mi aportación va más allá de un framework. Entiendo cómo se relacionan frontend, backend, APIs, bases de datos, almacenamiento e infraestructura. En mis últimos proyectos he aplicado esa base a tareas con Node.js/Express, Angular, React.js, varios motores SQL y entornos remotos, apoyándome en Cursor y agentes para acelerar la implementación. Yo defino y acoto el problema, aporto el contexto y participo en la validación; no confundo esa capacidad de adaptación con afirmar que soy especialista manual en cada tecnología.

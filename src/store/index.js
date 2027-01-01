@@ -25,7 +25,7 @@ export default createStore({
 			titulo3: 'Experiencia técnica',
 			descripcion3: 'Laravel y Vue.js son mi núcleo. También tengo experiencia práctica con SQL, Docker y servicios de AWS, además de mantenimiento y modernización de sistemas existentes.',
 			titulo4: 'Experiencia multi-stack',
-			descripcion4: 'En Mobentis participo en proyectos con Node.js/Express, Angular y React.js. Uso Cursor y agentes de IA para acelerar tareas sin confundir esa experiencia reciente con dominio manual experto.',
+			descripcion4: 'En mis últimos proyectos he trabajado con Node.js/Express, Angular y React.js. Me apoyo en Cursor y agentes de IA para acelerar tareas sin confundir experiencia aplicada con dominio manual experto.',
 			titulo5: 'Criterio y validación',
 			descripcion5: 'Aporto contexto, acoto el problema y reviso los cambios. La IA acelera la implementación; el criterio técnico y la responsabilidad de validar el resultado siguen siendo míos.'
 		},
@@ -74,7 +74,7 @@ export default createStore({
 					id: 3,
 					icon: 'ion-ios-monitor',
 					servicio: 'Trabajo en equipos multi-stack',
-					descripcion: 'Experiencia actual en proyectos con Node.js/Express, Angular y React.js, apoyada por herramientas de IA y validación técnica.'
+					descripcion: 'Experiencia profesional reciente con Node.js/Express, Angular y React.js, apoyada por herramientas de IA y validación técnica.'
 				},
 				{
 					id: 4,
@@ -100,7 +100,7 @@ export default createStore({
 				{
 					id: 2,
 					stack: 'Experiencia profesional reciente',
-					descripcion: 'Participo en proyectos con apoyo de Cursor y agentes; Angular, React y Node.js/Express son experiencia aplicada reciente, no mi especialización histórica.',
+					descripcion: 'En proyectos recientes he trabajado con apoyo de Cursor y agentes; Angular, React y Node.js/Express son experiencia aplicada reciente, no mi especialización histórica.',
 					tecnologias: ['Node.js / Express', 'Angular', 'React.js', 'Cursor', 'Agentes de IA'],
 					img: 'vue-react-node.png'
 				},
@@ -114,7 +114,7 @@ export default createStore({
 				{
 					id: 4,
 					stack: 'Entornos y herramientas',
-					descripcion: 'Experiencia práctica con Docker y servicios de AWS; en el puesto actual también trabajo con servidores remotos y RDP.',
+					descripcion: 'Experiencia práctica con Docker y servicios de AWS; en proyectos recientes también he trabajado con servidores remotos y RDP.',
 					tecnologias: ['Docker', 'AWS', 'RDP', 'Git', 'MCP'],
 					img: 'aws-docker.png'
 				}
@@ -123,7 +123,7 @@ export default createStore({
 		facts: {
 			texto: 'La experiencia con distintos stacks es reciente; mi fortaleza está en comprender cómo se integran sus partes y validar el resultado.',
 			desarrolloWebDesde: 2019,
-			proyectosActuales: 2
+			proyectosRecientes: 2
 		},
 		portafolio: {
 			texto: 'Una selección de proyectos publicados y ejercicios personales de distintas etapas. La experiencia profesional más reciente se describe en la sección de experiencia.',
@@ -443,11 +443,6 @@ export default createStore({
 		clients: {
 			entes: [
 				{
-					id: 18,
-					nombre: 'Mobentis',
-					texto: true
-				},
-				{
 					id: 17,
 					nombre: 'klinikare'
 				},
@@ -521,11 +516,11 @@ export default createStore({
 					id: 20,
 					inicio_mes: 'Nov',
 					inicio_anho: '2026',
-					fin_mes: 'Actual',
-					fin_anho: 'Actual',
-					cargo: 'Desarrollador Full-Stack',
-					descripcion: 'Participo en dos proyectos: uno con Node.js/Express y Angular, y otro con React.js. Con Cursor y agentes trabajo en tareas que conectan frontend, backend, bases de datos, almacenamiento y servicios remotos; también uso Docker y RDP.',
-					empresa: 'Mobentis Multisoft S.L.',
+					fin_mes: '',
+					fin_anho: '',
+					cargo: 'Desarrollo multi-stack asistido por IA',
+					descripcion: 'En mis últimos proyectos he trabajado con Node.js/Express y Angular, y con React.js en el frontend. Con apoyo de Cursor y agentes he abordado tareas de integración entre frontend, backend, bases de datos, almacenamiento y servidores remotos; también he usado Docker y RDP.',
+					empresa: 'Proyectos recientes',
 					imagen: null,
 					logos: []
 				},

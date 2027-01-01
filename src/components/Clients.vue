@@ -6,10 +6,7 @@
 					<h3>Experiencia profesional</h3>
 				</header>
 				<div class="owl-carousel clients-carousel">
-					<template v-for="ente in clients.entes" :key="ente.id">
-						<span v-if="ente.texto" class="client-label">{{ ente.nombre }}</span>
-						<img v-else class="p-2" :src="`img/clients/${ente.nombre}.png`" :alt="ente.nombre">
-					</template>
+					<img class="p-2" v-for="ente in clients.entes" :key="ente.id" :src="`img/clients/${ente.nombre}.png`" :alt="ente.nombre">
 				</div>
 			</div>
 		</section>
@@ -29,7 +26,7 @@
 								<img :src="experiencia.imagen || `img/experiencias/${experiencia.id}.png`" :alt="`Imagen ${experiencia.cargo}`" class="img-fluid">
 							</div>
 							<div v-else class="experience-placeholder" aria-hidden="true">
-								<span>MB</span>
+								<span>&lt;/&gt;</span>
 							</div>
 							<h2 class="cargo">{{ experiencia.cargo }}</h2>
 							<p class="descripcion p-2">{{ experiencia.descripcion }}</p>
@@ -48,7 +45,7 @@
 									:alt="`Logo ${logo}`"
 									:title="logo"
 								>
-								<small class="text-muted"><strong>{{ experiencia.fin_anho === 'Actual' ? 'Actual' : `${experiencia.fin_mes} ${experiencia.fin_anho}` }}</strong></small>
+								<small v-if="experiencia.fin_anho" class="text-muted"><strong>{{ `${experiencia.fin_mes} ${experiencia.fin_anho}` }}</strong></small>
 							</div>
 						</div>
 					</div>
@@ -104,18 +101,6 @@ export default {
 </script>
 
 <style scoped>
-.client-label {
-	display: flex;
-	align-items: center;
-	justify-content: center;
-	height: 72px;
-	padding: 0 1.5rem;
-	color: #333;
-	font-size: 1.1rem;
-	font-weight: 700;
-	white-space: nowrap;
-}
-
 #experiencia {
 	background-size: cover;
 	padding: 60px 0 40px 0;
