@@ -170,6 +170,9 @@ export default {
 }
 
 #course .course-wrap {
+	display: flex;
+	height: 100%;
+	flex-direction: column;
 	box-shadow: 0px 2px 12px rgba(0, 0, 0, 0.08);
 	transition: 0.3s;
 }
@@ -180,8 +183,7 @@ export default {
 
 #course .course-item {
 	position: relative;
-	height: 500px;
-	overflow: hidden;
+	height: auto;
 }
 
 #course .course-item figure {
@@ -284,7 +286,7 @@ figure img {
 }
 
 .titulo {
-	height: 20px;
+	min-height: 28px;
 	text-align: center;
 }
 
@@ -300,12 +302,18 @@ figure img {
 }
 
 .descripcion {
-	height: 115px !important;
-	text-align: justify;
+	flex: 1 0 auto;
+	text-align: left;
 }
 
 .descripcion p {
-	font-size: 95%;
+	margin: 0;
+	font-size: 85%;
+	line-height: 1.4;
+}
+
+#course .course-item .course-wrap > .d-flex {
+	margin-top: auto;
 }
 
 .preview-hidden {
