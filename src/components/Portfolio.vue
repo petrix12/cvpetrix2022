@@ -4,6 +4,7 @@
 			<div class="container">
 				<header class="section-header">
 					<h3 class="section-title">Portafolio</h3>
+					<p>{{ portafolio.texto }}</p>
 				</header>
 				<div class="row">
 					<div class="col-lg-12">

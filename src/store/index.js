@@ -19,155 +19,114 @@ export default createStore({
 		},
 		intro: {
 			titulo1: '¡Hola, soy Pedro Bazó!',
-			// Perfil 2026: full-stack senior (Laravel/Vue) + cloud/DevOps + Node e IA en flujo real
-			descripcion1: 'Ingeniero de Software Senior full-stack, con base sólida en Laravel y Vue.js y más de 20 años resolviendo problemas con software: de la automatización industrial al producto web en producción.',
-			titulo2: 'Visión Profesional',
-			descripcion2: 'Me gusta aterrizar requisitos ambiguos en entregables claros: definir alcance, construir con criterio y validar con pruebas reales. La buena ingeniería no solo escribe código; toma decisiones que acercan el negocio al resultado.',
-			titulo3: 'Stack Tecnológico',
-			descripcion3: 'Backend senior en PHP/Laravel y SQL (MySQL/MariaDB, SQL Server), frontend sólido en Vue.js, e infraestructura habitual con AWS (EC2, S3, RDS, ECS…) y Docker. Creciendo con fuerza en Node.js/Express y en desarrollo asistido por IA (Cursor, agentes y MCP).',
-			titulo4: 'Aprendizaje Continuo',
-			descripcion4: 'El oficio cambia rápido: profundizo en Cloud, DevOps, Node y en flujos con LLMs —prompting avanzado, APIs de modelos e integración de agentes— para entregar más rápido sin bajar el listón de calidad.',
-			titulo5: 'Filosofía de Trabajo',
-			// Frase de Edison: personal y potente; se mantiene
-			descripcion5: 'Mi mayor fortaleza es la persistencia y la capacidad analítica frente a problemas críticos. Me apropio de la frase de Thomas Edison: “Nuestra más grande debilidad yace en rendirnos. El camino más seguro hacia el éxito es siempre intentarlo una vez más”.'
+			descripcion1: 'Desarrollador de software con experiencia profesional desde 2019. Mi mayor profundidad está en PHP/Laravel y Vue.js; mi fortaleza transversal es entender cómo se conectan las piezas de un sistema.',
+			titulo2: 'Integración de sistemas',
+			descripcion2: 'Entiendo el flujo entre frontend, backend, APIs, bases de datos, almacenamiento e infraestructura, y sigo esas conexiones para resolver problemas de negocio.',
+			titulo3: 'Experiencia técnica',
+			descripcion3: 'Laravel y Vue.js son mi núcleo. También tengo experiencia práctica con SQL, Docker y servicios de AWS, además de mantenimiento y modernización de sistemas existentes.',
+			titulo4: 'Experiencia multi-stack',
+			descripcion4: 'En Mobentis participo en proyectos con Node.js/Express, Angular y React.js. Uso Cursor y agentes de IA para acelerar tareas sin confundir esa experiencia reciente con dominio manual experto.',
+			titulo5: 'Criterio y validación',
+			descripcion5: 'Aporto contexto, acoto el problema y reviso los cambios. La IA acelera la implementación; el criterio técnico y la responsabilidad de validar el resultado siguen siendo míos.'
 		},
 		destacados: [
 			{
 				id: 1,
-				icon: 'ion-ios-medkit', // Cambiado a medkit para mayor relevancia visual
-				servicio: 'Arquitectura HealthTech & Clínicas',
-				descripcion: 'Diseño y desarrollo de ecosistemas de Gestión Clínica escalables, enfocados en la seguridad de datos y la interoperabilidad multitenant.',
-				enlace: 'https://github.com/petrix12/Sistema-de-Historia-Cl-nica-en-Laravel'
+				icon: 'ion-ios-code',
+				servicio: 'Base sólida en Laravel y Vue',
+				descripcion: 'Mi experiencia más profunda está en el desarrollo y mantenimiento de aplicaciones web con PHP/Laravel y Vue.js.'
 			},
 			{
 				id: 2,
-				icon: 'ion-ios-cloud-upload',
-				servicio: 'DevOps & Infraestructura Cloud',
-				descripcion: 'Implementación de ciclos CI/CD, contenedorización con Docker y despliegue en entornos AWS/VPS optimizados para alto rendimiento.',
-				enlace: 'https://github.com/petrix12/deploy_2022'
+				icon: 'ion-ios-git-network',
+				servicio: 'Integración de extremo a extremo',
+				descripcion: 'Comprendo cómo interactúan interfaces, servicios, APIs, bases de datos, almacenamiento y entornos de ejecución.'
 			},
 			{
 				id: 3,
-				icon: 'ion-ios-book',
-				servicio: 'Modernización de Sistemas Legacy',
-				descripcion: 'Refactorización estratégica de plataformas complejas, migrando de arquitecturas monolíticas a soluciones modernas y mantenibles.',
-				enlace: 'https://github.com/petrix12/PlataformaDeCursosLaravel' 
-				// Nota: He adaptado el texto para que suene a "Modernización", que es lo que buscan hoy.
-			},
-			{
-				id: 4,
-				icon: 'ion-ios-browsers',
-				servicio: 'Pasarelas de Pago & Fintech',
-				descripcion: 'Integración avanzada de flujos de pago recurrentes y transacciones seguras utilizando Stripe, PayPal y APIs financieras externas.',
-				enlace: 'https://github.com/petrix12/pasarela_pago'
-			},
-			{
-				id: 5,
-				icon: 'ion-ios-cart',
-				servicio: 'Sistemas Escalables & Big Data',
-				descripcion: 'Desarrollo de aplicaciones de alta concurrencia con optimización de consultas SQL complejas para la gestión eficiente de grandes volúmenes de datos.',
-				enlace: 'https://github.com/petrix12/2021_ecommerce'
+				icon: 'ion-ios-lightbulb',
+				servicio: 'Adaptación multi-stack con IA',
+				descripcion: 'Aplico Cursor y agentes en tareas reales de distintos stacks, aportando contexto y participando en la validación técnica.'
 			}
 		],
 		calidad: {
-			// La cita de Kawasaki es excelente, la mantenemos porque habla de propósito.
-			texto: 'La mejor razón para iniciar una empresa es que esta tenga sentido, sentido para crear un producto o servicio que la sociedad necesite, y de esta forma hacer un mundo mejor. "Guy Kawasaki"',			
-			// Misión: De "automatización" a "ingeniería de valor"
-			mision: 'Proveer soluciones tecnológicas de alto impacto que optimicen procesos críticos mediante arquitecturas escalables, el uso de tecnologías de vanguardia y un compromiso innegociable con la calidad del código y la eficiencia operativa.',			
-			// Valores: Añadimos términos de seniority como "Mentorship" o "Excelencia"
-			valores: 'Excelencia técnica, integridad, adaptabilidad, compromiso con el aprendizaje continuo, mentalidad de equipo y pasión por la innovación resolutiva.',			
-			// Visión: De "ser un desarrollador" a "ser un referente técnico"
-			vision: 'Consolidarme como un referente técnico en el desarrollo de ecosistemas web complejos, reconocido por liderar procesos de modernización tecnológica que aporten simplicidad, robustez y valor estratégico a largo plazo.'
+			texto: 'Mi experiencia combina desarrollo web, automatización y trabajo reciente en distintos entornos tecnológicos.',
+			mision: 'Construir y mantener software útil, partiendo de requisitos concretos y aprovechando mi experiencia en Laravel, Vue y sistemas de datos.',
+			valores: 'Análisis, comunicación clara, aprendizaje continuo y transparencia sobre lo que domino y lo que estoy aprendiendo.',
+			vision: 'Aportar en equipos donde la integración entre sistemas, la colaboración y la validación cuidadosa sean parte del trabajo diario.'
 		},
 		servicios: {
-			texto: 'Hagas lo que hagas, hazlo tan bien para que vuelvan y además traigan a sus amigos. "Walt Disney"',
+			texto: 'Áreas en las que puedo aportar desde mi experiencia y mi capacidad para entender sistemas completos.',
 			items: [
 				{
 					id: 1,
-					icon: 'ion-ios-medkit',
-					servicio: 'Ecosistemas HealthTech',
-					descripcion: 'Especialista en el desarrollo de sistemas de gestión clínica, historias médicas digitales y soluciones interoperables bajo normativas de salud.',
-					enlace: 'https://github.com/petrix12/Sistema-de-Historia-Cl-nica-en-Laravel'
+					icon: 'ion-ios-code',
+					servicio: 'Desarrollo y mantenimiento web',
+					descripcion: 'Experiencia profesional con aplicaciones web, especialmente con PHP/Laravel y Vue.js.'
 				},
 				{
 					id: 2,
-					icon: 'ion-ios-cloud-upload',
-					servicio: 'Arquitectura Cloud & DevOps',
-					descripcion: 'Despliegue y administración de infraestructuras en AWS y VPS, utilizando Docker para la estandarización de entornos y alta disponibilidad.',
-					enlace: 'https://github.com/petrix12/deploy_2022'
+					icon: 'ion-ios-git-network',
+					servicio: 'Integración entre componentes',
+					descripcion: 'Seguimiento de dependencias entre frontend, backend, APIs, bases de datos, almacenamiento y servicios remotos.'
 				},
 				{
 					id: 3,
-					icon: 'ion-ios-cog',
-					servicio: 'Desarrollo de APIs & Microservicios',
-					descripcion: 'Diseño de arquitecturas backend robustas y escalables con Laravel, enfocadas en la integración de servicios externos y optimización de datos.',
-					enlace: 'https://github.com/petrix12/pasarela_pago'
+					icon: 'ion-ios-monitor',
+					servicio: 'Trabajo en equipos multi-stack',
+					descripcion: 'Experiencia actual en proyectos con Node.js/Express, Angular y React.js, apoyada por herramientas de IA y validación técnica.'
 				},
 				{
 					id: 4,
-					icon: 'ion-ios-barcode',
-					servicio: 'Software de Escritorio & Legacy',
-					descripcion: 'Desarrollo y mantenimiento de aplicaciones críticas en Delphi, C# y C++, garantizando estabilidad en sistemas de largo ciclo de vida.',
-					enlace: '#'
-				},
-				{
-					id: 5,
-					icon: 'ion-ios-monitor',
-					servicio: 'Modernización Front-end (SPA)',
-					descripcion: 'Creación de interfaces reactivas y dinámicas utilizando Vue.js y JavaScript moderno (ES6+), priorizando la experiencia de usuario (UX).',
-					enlace: '#'
-				},
-				{
-					id: 6,
 					icon: 'ion-ios-albums',
-					servicio: 'Gestión de Datos & BI',
-					descripcion: 'Consultoría y diseño de bases de datos relacionales (MySQL/SQL Server), optimización de queries complejas y automatización de reportes masivos.',
-					enlace: '#'
+					servicio: 'Automatización y datos',
+					descripcion: 'Trayectoria previa con herramientas internas, procesos e informes usando VBA, VB6, Delphi/Lazarus y SQL.'
 				}
 			]
 		},
 		accion: {
-			texto: 'Más allá de dominar lenguajes, mi mayor competencia es la resolución de problemas. No pretendo saberlo todo, pero estoy convencido de mi capacidad para encontrar y ejecutar la solución técnica que mejor se adapte a las necesidades del proyecto.'
+			texto: 'Busco aportar en un equipo donde mi experiencia en desarrollo web e integración de sistemas, junto con mi capacidad de adaptación, ayude a resolver problemas reales.'
 		},
 		skills: {
-			texto: 'Dominio de ecosistemas tecnológicos y capacidad de adaptación a arquitecturas modernas.',
+			texto: 'Distingo mi experiencia más profunda de las tecnologías que he usado profesionalmente en tareas recientes con apoyo de IA.',
 			stacks: [
 				{
 					id: 1,
-					stack: 'PHP & Laravel Expert',
-					color_bootstrap: 'bg-dark',
-					progressbar: 95, // Tu casa, tu fuerte principal
-					img: 'laravel-php.png'
+					stack: 'Experiencia principal',
+					descripcion: 'Desarrollo y mantenimiento de aplicaciones web; mi mayor profundidad práctica está en este stack.',
+					tecnologias: ['PHP', 'Laravel', 'Vue.js', 'JavaScript', 'APIs REST'],
+					img: 'laravel-vue.png'
 				},
 				{
 					id: 2,
-					stack: 'Modern JavaScript (Vue / React / Node)',
-					color_bootstrap: 'bg-success',
-					progressbar: 85, // Refleja que dominas JS y que saltar entre Vue o React no es problema
-					img: 'vue-react-node.png' 
+					stack: 'Experiencia profesional reciente',
+					descripcion: 'Participo en proyectos con apoyo de Cursor y agentes; Angular, React y Node.js/Express son experiencia aplicada reciente, no mi especialización histórica.',
+					tecnologias: ['Node.js / Express', 'Angular', 'React.js', 'Cursor', 'Agentes de IA'],
+					img: 'vue-react-node.png'
 				},
 				{
 					id: 3,
-					stack: 'Database Architecture (SQL / NoSQL)',
-					color_bootstrap: 'bg-info',
-					progressbar: 90, // Un Senior se distingue por sus bases de datos
+					stack: 'Bases de datos e integración',
+					descripcion: 'Conecto aplicaciones con servicios y motores relacionales, y uso SQL para consultar y resolver incidencias.',
+					tecnologias: ['MySQL', 'MariaDB', 'PostgreSQL', 'MS SQL Server', 'APIs'],
 					img: 'sql-nosql.png'
 				},
 				{
 					id: 4,
-					stack: 'DevOps & Cloud (AWS / Docker)',
-					color_bootstrap: 'bg-danger',
-					progressbar: 75, // Tu nueva ventaja competitiva
+					stack: 'Entornos y herramientas',
+					descripcion: 'Experiencia práctica con Docker y servicios de AWS; en el puesto actual también trabajo con servidores remotos y RDP.',
+					tecnologias: ['Docker', 'AWS', 'RDP', 'Git', 'MCP'],
 					img: 'aws-docker.png'
 				}
 			]
 		},
 		facts: {
-			texto: '“Vive como si fueses a morir mañana. Aprende como si fueses a vivir para siempre”. — Mahatma Gandhi',
-			cursos: 85,
-			horas: 824
+			texto: 'La experiencia con distintos stacks es reciente; mi fortaleza está en comprender cómo se integran sus partes y validar el resultado.',
+			desarrolloWebDesde: 2019,
+			proyectosActuales: 2
 		},
-		portafolio: { 
+		portafolio: {
+			texto: 'Una selección de proyectos publicados y ejercicios personales de distintas etapas. La experiencia profesional más reciente se describe en la sección de experiencia.',
 			proyectos: [
 				{
 					id: 28,
@@ -484,6 +443,11 @@ export default createStore({
 		clients: {
 			entes: [
 				{
+					id: 18,
+					nombre: 'Mobentis',
+					texto: true
+				},
+				{
 					id: 17,
 					nombre: 'klinikare'
 				},
@@ -554,13 +518,25 @@ export default createStore({
 			],
 			experiencias: [
 				{
+					id: 20,
+					inicio_mes: 'Nov',
+					inicio_anho: '2026',
+					fin_mes: 'Actual',
+					fin_anho: 'Actual',
+					cargo: 'Desarrollador Full-Stack',
+					descripcion: 'Participo en dos proyectos: uno con Node.js/Express y Angular, y otro con React.js. Con Cursor y agentes trabajo en tareas que conectan frontend, backend, bases de datos, almacenamiento y servicios remotos; también uso Docker y RDP.',
+					empresa: 'Mobentis Multisoft S.L.',
+					imagen: null,
+					logos: []
+				},
+				{
 					id: 19,
 					inicio_mes: 'Sep',
 					inicio_anho: '2024',
 					fin_mes: 'Abr', // Ajustar según fecha actual
 					fin_anho: '2026',
-					cargo: 'Senior Software Engineer',
-					descripcion: 'Liderazgo técnico en el desarrollo de soluciones HealthTech. Optimización de arquitecturas basadas en Laravel y jQuery, gestión de bases de datos de alta disponibilidad y mejora de procesos de despliegue y escalabilidad del producto.',
+					cargo: 'Desarrollador Full-Stack',
+					descripcion: 'Mantenimiento de software en producción y resolución de incidencias. Optimización de lógica y consultas en Laravel, MySQL y SQL Server; también trabajé con jQuery, Docker, AWS, Mautic/Symfony y una herramienta de apoyo en Lazarus.',
 					empresa: 'Klinikare Digital Health',
 					img: '',
 					logos: ['klinikare']
@@ -571,8 +547,8 @@ export default createStore({
 					inicio_anho: '2023',
 					fin_mes: 'Sep',
 					fin_anho: '2024',
-					cargo: 'Full Stack Web Developer',
-					descripcion: 'Desarrollo integral de aplicaciones web personalizadas utilizando el stack Laravel/Vue. Implementación de APIs RESTful, integraciones de terceros y optimización del rendimiento en el lado del cliente (Frontend).',
+					cargo: 'Desarrollador Full-Stack',
+					descripcion: 'Desarrollo y modernización de módulos web con Laravel y Vue.js, tanto en aplicaciones monolíticas como en servicios conectados mediante APIs. Trabajo con SQL, Docker y AWS.',
 					empresa: 'Commutatio',
 					img: '',
 					logos: ['commutatio']
@@ -583,8 +559,8 @@ export default createStore({
 					inicio_anho: '2019',
 					fin_mes: 'Mar',
 					fin_anho: '2023',
-					cargo: 'Senior Full-Stack Developer',
-					descripcion: 'Arquitectura y desarrollo de plataformas de gestión de datos a gran escala. Especialista en ecosistemas Laravel y Vue.js, automatización de flujos de captación de clientes y administración de servicios en la nube.',
+					cargo: 'Desarrollador Full-Stack',
+					descripcion: 'Desarrollo y evolución de una plataforma web de negocio con Laravel, Vue y MySQL, integración con APIs y servicios cloud, y coordinación de dos desarrolladores junior.',
 					empresa: 'Sefar Universal S.L.',
 					img: '',
 					logos: ['sefar']
@@ -1282,10 +1258,10 @@ export default createStore({
 			}
 		],
 		footer: {
-			texto: 'Ingeniero Senior especializado en el desarrollo de aplicaciones robustas con Laravel y ecosistemas Modern JavaScript (Vue/React). Experto en automatización de procesos industriales y arquitecturas de datos complejas.',
+			texto: 'Desarrollador de software con experiencia profesional desde 2019. Laravel y Vue.js son mi base; la integración de sistemas y la adaptación multi-stack amplían mi aporte.',
 			empresa: 'Soluciones++',
-			proposito: 'Mi enfoque se basa en la ingeniería aplicada: transformar problemas de negocio en soluciones técnicas eficientes y escalables. Entiendo el software como una herramienta para optimizar procesos, aportando criterio analítico, adaptabilidad técnica y un compromiso absoluto con la calidad del dato.',
-			actividad: 'Ingeniería de Software & Optimización de Procesos'
+			proposito: 'Analizo el problema, entiendo las dependencias entre componentes y trabajo con el equipo para implementar y validar soluciones útiles, sin exagerar el alcance de mi experiencia.',
+			actividad: 'Desarrollo de software e integración de sistemas'
 		}
 	},
 	mutations: {

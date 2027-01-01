@@ -3,17 +3,17 @@
         <section id="facts"  class="wow fadeIn">
             <div class="container">
                 <header class="section-header">
-                    <h3>Autoaprendizaje</h3>
+                    <h3>Experiencia en contexto</h3>
                     <p>{{ facts.texto }}</p>
                 </header>
                 <div class="row counters">
                     <div class="col-lg-6 col-6 text-center">
-                        <span data-toggle="counter-up">{{ facts.cursos }}</span>
-                        <p>Cursos realizados</p>
+                        <span>{{ facts.desarrolloWebDesde }}</span>
+                        <p>Experiencia profesional en desarrollo web desde</p>
                     </div>
                     <div class="col-lg-6 col-6 text-center">
-                        <span data-toggle="counter-up">{{ facts.horas }}</span>
-                        <p>Horas invertidas</p>
+                        <span>{{ facts.proyectosActuales }}</span>
+                        <p>Proyectos actuales con stacks distintos</p>
                     </div>
                 </div>
                 <div class="facts-img">

@@ -13,7 +13,7 @@
 							<ul>
 								<li><i class="ion-ios-arrow-right"></i> <a href="#intro" class="scrollto">Inicio</a></li>
 								<li><i class="ion-ios-arrow-right"></i> <a href="#portfolio" class="scrollto">Portafolio</a></li>
-								<li><i class="ion-ios-arrow-right"></i> <a href="#services" class="scrollto">Servicios</a></li>
+								<li><i class="ion-ios-arrow-right"></i> <a href="#services" class="scrollto">Qué aporto</a></li>
 								<li><i class="ion-ios-arrow-right"></i> <a href="#clients" class="scrollto">Experiencia</a></li>
 								<li><i class="ion-ios-arrow-right"></i> <a href="#team" class="scrollto">Estudios</a></li>
 							</ul>
@@ -49,7 +49,7 @@
 					&copy; Copyright <strong>{{ footer.empresa }}</strong>. All Rights Reserved
 				</div>
 				<div class="credits">
-					Una muy buena opción para la <a href="#portfolio">{{ footer.actividad }}</a>
+					Perfil profesional: <a href="#intro" class="scrollto">{{ footer.actividad }}</a>
 				</div>
 				<!-- <router-link to="/admin">Prueba GitHub Pages 5</router-link> -->
 			</div>

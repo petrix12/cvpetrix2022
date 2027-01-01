@@ -6,7 +6,10 @@
 					<h3>Experiencia profesional</h3>
 				</header>
 				<div class="owl-carousel clients-carousel">
-					<img class="p-2" v-for="ente in clients.entes" :key="ente.id" :src="`img/clients/${ente.nombre}.png`" :alt="ente.nombre">
+					<template v-for="ente in clients.entes" :key="ente.id">
+						<span v-if="ente.texto" class="client-label">{{ ente.nombre }}</span>
+						<img v-else class="p-2" :src="`img/clients/${ente.nombre}.png`" :alt="ente.nombre">
+					</template>
 				</div>
 			</div>
 		</section>
@@ -22,8 +25,11 @@
 						:data-wow-delay="estiloCard(item + 1)"
 					>
 						<div class="about-col">
-							<div class="img">
-								<img :src="`img/experiencias/${experiencia.id}.png`" :alt="`Imagen ${experiencia.cargo}`" class="img-fluid">
+							<div v-if="experiencia.imagen !== null" class="img">
+								<img :src="experiencia.imagen || `img/experiencias/${experiencia.id}.png`" :alt="`Imagen ${experiencia.cargo}`" class="img-fluid">
+							</div>
+							<div v-else class="experience-placeholder" aria-hidden="true">
+								<span>MB</span>
 							</div>
 							<h2 class="cargo">{{ experiencia.cargo }}</h2>
 							<p class="descripcion p-2">{{ experiencia.descripcion }}</p>
@@ -98,6 +104,18 @@ export default {
 </script>
 
 <style scoped>
+.client-label {
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	height: 72px;
+	padding: 0 1.5rem;
+	color: #333;
+	font-size: 1.1rem;
+	font-weight: 700;
+	white-space: nowrap;
+}
+
 #experiencia {
 	background-size: cover;
 	padding: 60px 0 40px 0;
@@ -133,6 +151,18 @@ export default {
 
 #experiencia .about-col .img img {
 	border-radius: 4px 4px 0 0;
+}
+
+.experience-placeholder {
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	aspect-ratio: 16 / 9;
+	border-radius: 4px 4px 0 0;
+	background: linear-gradient(135deg, #f1f8f4, #dcefe4);
+	color: #18d26e;
+	font-size: 3rem;
+	font-weight: 700;
 }
 
 #experiencia .about-col .icon {
@@ -175,14 +205,16 @@ export default {
 }
 
 .cargo {
-	height: 20px !important;
+	min-height: 20px;
+	height: auto !important;
 	font-size: 80% !important;
 	margin-top: 0.5rem !important;
 	line-height: 1.5em !important;
 }
 
 .descripcion {
-	height: 100px !important;
+	min-height: 100px;
+	height: auto !important;
 	font-size: 70% !important;
 	margin-top: 1.3rem !important;
 	line-height: 1.5em !important;
@@ -190,7 +222,8 @@ export default {
 }
 
 .empresa {
-	height: 65px !important;
+	min-height: 65px;
+	height: auto !important;
 	font-size: 55% !important;
 	margin-top: 0.5rem !important;
 	line-height: 1.5em !important;
@@ -198,7 +231,8 @@ export default {
 }
 
 .lapso {
-	height: 30px !important;
+	min-height: 30px;
+	height: auto !important;
 	font-size: 70% !important;
 }
 

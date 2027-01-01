@@ -3,7 +3,7 @@
         <section id="about">
             <div class="container">
                 <header class="section-header">
-                    <h3>Política de calidad</h3>
+                    <h3>Mi enfoque profesional</h3>
                     <p>{{ calidad.texto }}</p>
                 </header>
                 <div class="row about-cols">
@@ -13,7 +13,7 @@
                                 <img src="img/about-mission.jpg" alt="" class="img-fluid">
                                 <div class="icon"><i class="ion-ios-speedometer-outline"></i></div>
                             </div>
-                            <h2 class="title"><a href="#">Misión</a></h2>
+                            <h2 class="title">Mi base técnica</h2>
                             <p class="alto">{{ calidad.mision }}</p>
                         </div>
                     </div>
@@ -23,7 +23,7 @@
                                 <img src="img/about-plan.jpg" alt="" class="img-fluid">
                                 <div class="icon"><i class="ion-ios-list-outline"></i></div>
                             </div>
-                            <h2 class="title"><a href="#">Valores</a></h2>
+                            <h2 class="title">Cómo trabajo</h2>
                             <p class="alto">{{ calidad.valores }}</p>
                         </div>
                     </div>
@@ -33,7 +33,7 @@
                                 <img src="img/about-vision.jpg" alt="" class="img-fluid">
                                 <div class="icon"><i class="ion-ios-eye-outline"></i></div>
                             </div>
-                            <h2 class="title"><a href="#">Visión</a></h2>
+                            <h2 class="title">Qué aporto</h2>
                             <p class="alto">{{ calidad.vision }}</p>
                         </div>
                     </div>
