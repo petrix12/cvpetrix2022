@@ -32,13 +32,13 @@ export default createStore({
 		destacados: [
 			{
 				id: 1,
-				icon: 'ion-ios-code',
+				icon: 'ion-code',
 				servicio: 'Base sólida en Laravel y Vue',
 				descripcion: 'Mi experiencia más profunda está en el desarrollo y mantenimiento de aplicaciones web con PHP/Laravel y Vue.js.'
 			},
 			{
 				id: 2,
-				icon: 'ion-ios-git-network',
+				icon: 'ion-network',
 				servicio: 'Integración de extremo a extremo',
 				descripcion: 'Comprendo cómo interactúan interfaces, servicios, APIs, bases de datos, almacenamiento y entornos de ejecución.'
 			},
@@ -60,13 +60,13 @@ export default createStore({
 			items: [
 				{
 					id: 1,
-					icon: 'ion-ios-code',
+					icon: 'ion-code',
 					servicio: 'Desarrollo y mantenimiento web',
 					descripcion: 'Experiencia profesional con aplicaciones web, especialmente con PHP/Laravel y Vue.js.'
 				},
 				{
 					id: 2,
-					icon: 'ion-ios-git-network',
+					icon: 'ion-network',
 					servicio: 'Integración entre componentes',
 					descripcion: 'Seguimiento de dependencias entre frontend, backend, APIs, bases de datos, almacenamiento y servicios remotos.'
 				},
