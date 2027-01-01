@@ -523,9 +523,7 @@ export default createStore({
 					empresa: 'Proyectos recientes',
 					imagen: 'img/experiencias/20.png',
 					imagen_alt: 'Persona usando un portátil con una ilustración de inteligencia artificial',
-					logotipo: 'img/logos/mobentis.png',
-					logotipo_alt: 'Logo de Mobentis',
-					logos: []
+					logos: ['mobentis']
 				},
 				{
 					id: 19,
