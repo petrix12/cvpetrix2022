@@ -24,7 +24,7 @@ Entre 2006 y 2021 trabajé en PDVSA en funciones de ingeniería, planificación,
 
 ## Lo que hago ahora
 
-Desde el **16 de noviembre de 2026** trabajo en **Mobentis Multisoft S.L.**, en un producto B2B. Participo en tareas de desarrollo dentro de un entorno con Node.js/Express y frontend Angular, utilizando Cursor, agentes de IA y un servidor MCP que aporta contexto de la base de datos.
+Desde el **16 de noviembre de 2026** trabajo en **Mobentis Multisoft S.L.** y participo en tareas de desarrollo en dos proyectos: uno con Node.js/Express y frontend Angular, y otro con React.js en el frontend. Utilizo Cursor, agentes de IA y un servidor MCP que aporta contexto de la base de datos.
 
 En este trabajo también he abordado tareas que cruzan frontend, backend, bases de datos y almacenamiento; trabajo con servicios y servidores remotos mediante consola y escritorio remoto (RDP), y con Docker. En el contexto de esas tareas he utilizado MySQL, MariaDB, PostgreSQL y MS SQL Server.
 
@@ -37,7 +37,8 @@ Mi contribución no consiste en afirmar que tengo el mismo dominio manual de tod
 | Desarrollo web | Experiencia profesional desde 2019 en backend y full-stack; PHP/Laravel es mi núcleo de mayor profundidad. |
 | Frontend | Experiencia profesional con Vue.js (Options API y Composition API); JavaScript y mantenimiento de interfaces existentes. |
 | Node.js / Express | Experiencia profesional actual en tareas del producto, acelerada con agentes; no equivale a seniority escribiendo todo el código manualmente. |
-| Angular | Trabajo actual en el frontend del producto con Cursor/agentes; no me presento como especialista autónomo en Angular. |
+| Angular | Trabajo actual en el frontend de uno de los proyectos con Cursor/agentes; no me presento como especialista autónomo en Angular. |
+| React.js | Trabajo actual en el frontend de otro proyecto con Cursor/agentes; no me presento como especialista autónomo en React. |
 | Bases de datos | Experiencia extensa con MySQL/MariaDB y consultas en MS SQL Server; uso reciente de PostgreSQL en el contexto de trabajo multi-stack. No afirmo especialización en administración de todos estos motores. |
 | Integración y arquitectura | Laravel MVC, APIs REST, aplicaciones monolíticas y servicios conectados. Buena comprensión de los límites entre frontend, backend, datos, almacenamiento e infraestructura. |
 | Infraestructura de desarrollo | Experiencia práctica con Docker y servicios AWS; interacción con servidores remotos por consola y RDP. |
@@ -59,6 +60,10 @@ Mi contribución no consiste en afirmar que tengo el mismo dominio manual de tod
 
 Para puestos cuyo requisito central sea programar Angular o Node.js con autonomía senior y sin apoyo de agentes, conviene ser transparente sobre el carácter reciente y asistido de mi experiencia en esos stacks.
 
+## Publicación y actividad complementaria
+
+En 2026 reedité y publiqué de forma independiente el libro de no ficción *La furia de San Julián* en Amazon. El **15 de diciembre de 2026** presenté el libro en el **Ateneo Jovellanos, en Gijón**. Es un logro personal y editorial complementario, no parte de mi especialización técnica.
+
 ## Presentación breve
 
-> Mi experiencia principal está en Laravel, Vue y sistemas de datos, pero mi aportación va más allá de un framework. Entiendo cómo se relacionan frontend, backend, APIs, bases de datos, almacenamiento e infraestructura. En mi trabajo actual he aplicado esa base a tareas con Node.js/Express, Angular, varios motores SQL y entornos remotos, apoyándome en Cursor y agentes para acelerar la implementación. Yo defino y acoto el problema, aporto el contexto y participo en la validación; no confundo esa capacidad de adaptación con afirmar que soy especialista manual en cada tecnología.
+> Mi experiencia principal está en Laravel, Vue y sistemas de datos, pero mi aportación va más allá de un framework. Entiendo cómo se relacionan frontend, backend, APIs, bases de datos, almacenamiento e infraestructura. En mi trabajo actual he aplicado esa base a tareas con Node.js/Express, Angular, React.js, varios motores SQL y entornos remotos, apoyándome en Cursor y agentes para acelerar la implementación. Yo defino y acoto el problema, aporto el contexto y participo en la validación; no confundo esa capacidad de adaptación con afirmar que soy especialista manual en cada tecnología.

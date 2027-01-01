@@ -12,7 +12,7 @@
 window.cvData = {
     nombre: 'Pedro Jesús Bazó Canelón',
     titulo_profesional: 'Desarrollador Full-Stack | Integración multi-stack · IA aplicada',
-    perfil_profesional: 'Desarrollador de software con experiencia profesional en productos web desde 2019 y una base sólida en PHP/Laravel, Vue.js, SQL, Docker y AWS. Mi fortaleza es entender e integrar frontend, backend, APIs, datos, almacenamiento e infraestructura. Desde el 16 de noviembre de 2026 trabajo con tareas multi-stack en Node.js/Express y un producto Angular, apoyándome en Cursor, agentes y MCP para acelerar la implementación y validar entregas. Esta experiencia amplía mi capacidad de adaptación; no la presento como seniority manual en cada tecnología.',
+    perfil_profesional: 'Desarrollador de software con experiencia profesional en productos web desde 2019 y una base sólida en PHP/Laravel, Vue.js, SQL, Docker y AWS. Mi fortaleza es entender e integrar frontend, backend, APIs, datos, almacenamiento e infraestructura. Desde el 16 de noviembre de 2026 trabajo en dos proyectos de Mobentis: uno con Node.js/Express y frontend Angular, y otro con frontend React.js. Me apoyo en Cursor, agentes y MCP para acelerar la implementación y validar entregas. Esta experiencia amplía mi capacidad de adaptación; no la presento como seniority manual en cada tecnología.',
     especialidades_impacto: [
         {
             nombre: "Rol & Especialidad",
@@ -45,6 +45,7 @@ window.cvData = {
         'Vue.js | JavaScript',
         'Node.js | Express (actual con IA)',
         'Angular (actual con IA)',
+        'React.js (actual con IA)',
         'MySQL | MariaDB | PostgreSQL',
         'MS SQL Server | APIs REST',
         'Docker | AWS',
@@ -82,11 +83,11 @@ window.cvData = {
             rol: 'Desarrollador Full-Stack',
             periodo: '16 nov. 2026 – Actualidad',
             funciones: [
-                'Resuelvo tareas en producto B2B con Node.js/Express y frontend Angular, mediante Cursor/agentes y MCP con contexto de base de datos',
+                'Resuelvo tareas en dos proyectos: uno con Node.js/Express y frontend Angular, y otro con frontend React.js; utilizo Cursor/agentes y MCP con contexto de base de datos',
                 'Integro y diagnostico flujos entre frontend, backend, bases de datos y almacenamiento en servidores remotos; trabajo con consola y RDP',
                 'Valido entregas con pruebas de endpoints, tests unitarios y de integridad, y revisión de casos de fallo'
             ],
-            stack: 'Node.js, Express, Angular (experiencia actual asistida), MySQL, MariaDB, PostgreSQL, MS SQL Server, Docker, RDP, Cursor, MCP, Git.'
+            stack: 'Node.js, Express, Angular y React.js (experiencia actual asistida), MySQL, MariaDB, PostgreSQL, MS SQL Server, Docker, RDP, Cursor, MCP, Git.'
         },
         {
             empresa: 'Klinikare Digital Health',
@@ -152,7 +153,7 @@ window.cvData = {
     saludo_carte_presentacion: 'Estimado/a responsable de selección y equipo técnico,',
     cuerpo_carte_presentacion: [
         'Mi propuesta combina una base técnica demostrada con capacidad de adaptación: tengo experiencia profunda en <strong>PHP/Laravel</strong>, <strong>Vue.js</strong>, SQL, Docker y AWS, y experiencia profesional actual en tareas multi-stack.',
-        'Desde el <strong>16 de noviembre de 2026</strong>, en <strong>Mobentis</strong>, trabajo en un producto con <strong>Node.js/Express</strong> y frontend Angular, además de bases de datos y entornos remotos. Uso Cursor, agentes y MCP para aportar contexto y acelerar la implementación; distingo esta experiencia asistida de la especialización manual en cada framework.',
+        'Desde el <strong>16 de noviembre de 2026</strong>, en <strong>Mobentis</strong>, trabajo en dos proyectos: uno con <strong>Node.js/Express</strong> y frontend Angular, y otro con frontend React.js, además de tareas con bases de datos y entornos remotos. Uso Cursor, agentes y MCP para aportar contexto y acelerar la implementación; distingo esta experiencia asistida de la especialización manual en cada framework.',
         'Mi fortaleza transversal es entender cómo se conectan <strong>frontend, backend, APIs, bases de datos, almacenamiento e infraestructura</strong>, acotar el problema y seguir sus dependencias.',
         'Participo en la validación con pruebas de endpoints, tests y comprobaciones de casos de fallo. <strong>La IA acelera el trabajo; el alcance, el criterio y la aceptación de la entrega siguen siendo responsabilidad mía.</strong>',
         'Busco un equipo donde primen calidad de software, colaboración y mentalidad resolutiva. Inglés A2 (lectura técnica; sin fluidez oral). Gracias por valorar mi candidatura.'
@@ -207,7 +208,12 @@ window.cvData = {
         {
             nombre: 'Angular',
             nivel: 'Experiencia profesional actual, asistida por IA',
-            descripcion: 'Frontend del producto actual; no me presento como especialista autónomo en Angular'
+            descripcion: 'Frontend de uno de los proyectos actuales; no me presento como especialista autónomo en Angular'
+        },
+        {
+            nombre: 'React.js',
+            nivel: 'Experiencia profesional actual, asistida por IA',
+            descripcion: 'Frontend de otro proyecto actual; no me presento como especialista autónomo en React'
         },
         {
             nombre: 'Symfony',
@@ -217,7 +223,7 @@ window.cvData = {
         {
             nombre: 'Frontend / NoSQL / TS',
             nivel: 'Básico-Intermedio',
-            descripcion: 'TypeScript práctico (no experto prod). React (estudio/proyectos). MongoDB y Redis básicos'
+            descripcion: 'TypeScript práctico (no experto prod). MongoDB y Redis básicos'
         }
     ],
     limites_tecnicos: [
@@ -383,7 +389,8 @@ window.cvData = {
             icono: 'fa-solid fa-book-open',
             descripcion: 'Libro de no ficción sobre la tragedia natural de Vargas (1999). Edición independiente.',
             logros: [
-                'Edición, maquetación digital y publicación internacional KDP'
+                'Edición, maquetación digital y publicación en Amazon KDP',
+                'Presentación del libro el 15 de diciembre de 2026 en el Ateneo Jovellanos, Gijón'
             ],
             stack: 'Amazon KDP, Redacción Narrativa.',
             links: [
