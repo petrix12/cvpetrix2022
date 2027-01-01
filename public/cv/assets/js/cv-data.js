@@ -12,7 +12,7 @@
 window.cvData = {
     nombre: 'Pedro Jesús Bazó Canelón',
     titulo_profesional: 'Desarrollador Full-Stack | Integración multi-stack · IA aplicada',
-    perfil_profesional: 'Desarrollador de software con experiencia profesional en productos web desde 2019 y una base sólida en PHP/Laravel, Vue.js, SQL, Docker y AWS. Mi fortaleza es entender e integrar frontend, backend, APIs, datos, almacenamiento e infraestructura. En mis últimos proyectos he trabajado con Node.js/Express y frontend Angular, y con React.js en el frontend. Me he apoyado en Cursor, agentes y MCP para acelerar tareas y validar entregas. Esta experiencia amplía mi capacidad de adaptación; no la presento como seniority manual en cada tecnología.',
+    perfil_profesional: 'Desarrollador de software con experiencia profesional en productos web desde 2019. Mi mayor profundidad técnica está en PHP/Laravel y Vue.js, con experiencia práctica en SQL, Docker y AWS. Aporto una visión integral para conectar interfaces, APIs, servicios, bases de datos, almacenamiento e infraestructura, y convertir necesidades de negocio en soluciones funcionales. En proyectos recientes he trabajado con Node.js/Express en el backend y Angular o React en el frontend, con apoyo de Cursor, agentes de IA y MCP para comprender código existente, implementar cambios y validar resultados. Me adapto a distintos stacks con criterio técnico y claridad sobre el alcance real de mi experiencia en cada tecnología.',
     especialidades_impacto: [
         {
             nombre: "Rol & Especialidad",
@@ -82,7 +82,7 @@ window.cvData = {
             rol: 'Desarrollo multi-stack asistido por IA',
             periodo: 'Nov 2026',
             funciones: [
-                'En mis últimos proyectos he trabajado con Node.js/Express y frontend Angular, y con React.js en el frontend; me apoyo en Cursor, agentes y MCP con contexto de base de datos',
+                'En proyectos recientes he trabajado con Node.js/Express, Angular y React, apoyándome en Cursor, agentes y MCP con contexto de base de datos',
                 'He abordado tareas de integración entre frontend, backend, bases de datos, almacenamiento y servidores remotos, mediante consola y RDP',
                 'Participo en la validación con pruebas de endpoints, tests unitarios y de integridad, y revisión de casos de fallo'
             ],
