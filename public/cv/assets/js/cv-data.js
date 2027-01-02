@@ -12,7 +12,7 @@
 window.cvData = {
     nombre: 'Pedro Jesús Bazó Canelón',
     titulo_profesional: 'Desarrollador Full-Stack | Integración multi-stack · IA aplicada',
-    perfil_profesional: 'Desarrollador de software con experiencia profesional en productos web desde 2019. Mi mayor profundidad técnica está en PHP/Laravel y Vue.js, con experiencia práctica en SQL, Docker y AWS. Aporto una visión integral para conectar interfaces, APIs, servicios, bases de datos, almacenamiento e infraestructura, y convertir necesidades de negocio en soluciones funcionales. En proyectos recientes he trabajado con Node.js/Express en el backend y Angular o React en el frontend, con apoyo de Cursor, agentes de IA y MCP para comprender código existente, implementar cambios y validar resultados. Me adapto a distintos stacks con criterio técnico y claridad sobre el alcance real de mi experiencia en cada tecnología.',
+    perfil_profesional: 'Desarrollador de software con experiencia profesional en productos web desde 2019. Mi mayor profundidad técnica está en PHP/Laravel y Vue.js, con experiencia práctica en SQL, Docker y AWS. Comprendo cómo se integran interfaces, APIs, bases de datos, almacenamiento e infraestructura; a partir de objetivos y contexto, defino el camino técnico y guío el uso de IA para implementar. En proyectos recientes he trabajado con Node.js/Express, Angular y React. Después de implementar, valido endpoints, pruebas unitarias y de integridad, smoke tests y casos de fallo para entregar soluciones funcionales y robustas.',
     especialidades_impacto: [
         {
             nombre: "Rol & Especialidad",
@@ -26,7 +26,7 @@ window.cvData = {
         },
         {
             nombre: "Flujo de Trabajo con IA",
-            descripcion: "Cursor + agentes + MCP para acelerar la implementación; defino alcance, aporto contexto y participo en la validación.",
+            descripcion: "Guío Cursor, agentes y MCP con objetivos y contexto; después someto los cambios a pruebas de endpoints, unitarias, de integridad y smoke.",
             icono: "fa-solid fa-wand-magic-sparkles"
         }
     ],
@@ -78,15 +78,15 @@ window.cvData = {
     ],
     experiencia_profesional: [
         {
-            empresa: 'Proyectos recientes',
-            rol: 'Desarrollo multi-stack asistido por IA',
+            empresa: 'Mobentis',
+            rol: 'Desarrollador de software',
             periodo: 'Nov 2026',
             funciones: [
-                'En proyectos recientes he trabajado con Node.js/Express, Angular y React, apoyándome en Cursor, agentes y MCP con contexto de base de datos',
-                'He abordado tareas de integración entre frontend, backend, bases de datos, almacenamiento y servidores remotos, mediante consola y RDP',
-                'Participo en la validación con pruebas de endpoints, tests unitarios y de integridad, y revisión de casos de fallo'
+                'Trabajo en proyectos web multi-stack con apoyo de Cursor y agentes de IA; aporto contexto, aclaro objetivos y guío la implementación en Node.js/Express, Angular y React',
+                'Integro frontend, backend, APIs, bases de datos, almacenamiento y servidores remotos; he trabajado con MySQL, MariaDB, PostgreSQL, MS SQL Server, Docker, RDP y Lazarus',
+                'Tras implementar, hago QA riguroso con pruebas de endpoints, unitarias, de integridad y smoke, además de revisar casos de fallo y regresiones'
             ],
-            stack: 'Node.js, Express, Angular y React.js (experiencia reciente asistida), MySQL, MariaDB, PostgreSQL, MS SQL Server, Docker, RDP, Cursor, MCP, Git.'
+            stack: 'Node.js, Express, Angular, React.js, MySQL, MariaDB, PostgreSQL, MS SQL Server, Docker, RDP, Lazarus, Cursor, agentes de IA, MCP, Git.'
         },
         {
             empresa: 'Klinikare Digital Health',
