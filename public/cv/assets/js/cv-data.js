@@ -79,7 +79,7 @@ window.cvData = {
             empresa: 'Mobentis Multisoft SL',
             ubicacion_empresa: 'Llanera, España · Híbrido',
             rol: 'Desarrollador de software',
-            periodo: 'Nov 2026',
+            periodo: 'Nov 2026 - Presente',
             funciones: [
                 'Trabajo en proyectos web multi-stack con apoyo de Cursor y agentes de IA; aporto contexto, aclaro objetivos y guío la implementación en Node.js/Express, Angular y React',
                 'Integro frontend, backend, APIs, bases de datos, almacenamiento y servidores remotos; he trabajado con MySQL, MariaDB, PostgreSQL, MS SQL Server, Docker, RDP y Lazarus',

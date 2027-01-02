@@ -6,7 +6,14 @@
 					<h3>Experiencia profesional</h3>
 				</header>
 				<div class="owl-carousel clients-carousel">
-					<img class="p-2" v-for="ente in clients.entes" :key="ente.id" :src="`img/clients/${ente.nombre}.png`" :alt="ente.nombre">
+					<img
+						v-for="ente in clients.entes"
+						:key="ente.id"
+						class="p-2"
+						:class="{ 'client-logo--mobentis': ente.nombre === 'mobentis' }"
+						:src="`img/clients/${ente.nombre}.png`"
+						:alt="ente.nombre"
+					>
 				</div>
 			</div>
 		</section>
@@ -246,5 +253,9 @@ export default {
 
 .preview-hidden {
 	display: none !important;
+}
+
+#clients .client-logo--mobentis {
+	opacity: 1;
 }
 </style>
