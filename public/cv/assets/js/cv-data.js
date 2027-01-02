@@ -77,7 +77,7 @@ window.cvData = {
     experiencia_profesional: [
         {
             empresa: 'Mobentis Multisoft SL',
-            ubicacion_empresa: 'Lugo de Llanera, España · Híbrido',
+            ubicacion_empresa: 'Llanera, España · Híbrido',
             rol: 'Desarrollador de software',
             periodo: 'Nov 2026',
             funciones: [
