@@ -43,9 +43,7 @@ window.cvData = {
     tech_skills: [
         'Laravel | PHP',
         'Vue.js | JavaScript',
-        'Node.js | Express (experiencia reciente con IA)',
-        'Angular (experiencia reciente con IA)',
-        'React.js (experiencia reciente con IA)',
+        'Node.js | Express',
         'MySQL | MariaDB | PostgreSQL',
         'MS SQL Server | APIs REST',
         'Docker | AWS',
@@ -79,6 +77,7 @@ window.cvData = {
     experiencia_profesional: [
         {
             empresa: 'Mobentis',
+            ubicacion_empresa: 'Lugo de Llanera, España · Híbrido',
             rol: 'Desarrollador de software',
             periodo: 'Nov 2026',
             funciones: [
